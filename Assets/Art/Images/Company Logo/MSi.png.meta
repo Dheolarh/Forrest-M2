@@ -1,0 +1,1742 @@
+fileFormatVersion: 2
+guid: 850b378bd253d7d4780baf64d1a5322f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8019821315887789405
+    second: MSi_0
+  - first:
+      213: -7471420379269237837
+    second: MSi_1
+  - first:
+      213: 5714471361425416083
+    second: MSi_2
+  - first:
+      213: -8774029591318585070
+    second: MSi_3
+  - first:
+      213: -2276632329811666344
+    second: MSi_4
+  - first:
+      213: -7478711812310789092
+    second: MSi_5
+  - first:
+      213: -3149510108603772021
+    second: MSi_6
+  - first:
+      213: -7866406184285662756
+    second: MSi_7
+  - first:
+      213: -7175595871703919583
+    second: MSi_8
+  - first:
+      213: -8042460141849077991
+    second: MSi_9
+  - first:
+      213: -9105641523772735407
+    second: MSi_10
+  - first:
+      213: -2524688965190928128
+    second: MSi_11
+  - first:
+      213: 3970144701476216362
+    second: MSi_12
+  - first:
+      213: 5213345599914163178
+    second: MSi_13
+  - first:
+      213: 6138854575797131658
+    second: MSi_14
+  - first:
+      213: -8778375378058577582
+    second: MSi_15
+  - first:
+      213: 3870873997401693307
+    second: MSi_16
+  - first:
+      213: -2181639333245664940
+    second: MSi_17
+  - first:
+      213: 3885381268113133933
+    second: MSi_18
+  - first:
+      213: 5618012695954527171
+    second: MSi_19
+  - first:
+      213: -1195528878585772996
+    second: MSi_20
+  - first:
+      213: -8775623312878499850
+    second: MSi_21
+  - first:
+      213: 2677374806781638379
+    second: MSi_22
+  - first:
+      213: 6777345405633042680
+    second: MSi_23
+  - first:
+      213: 5720687085342516341
+    second: MSi_24
+  - first:
+      213: 2726062571392544901
+    second: MSi_25
+  - first:
+      213: 770202779434846282
+    second: MSi_26
+  - first:
+      213: 2233889989473600639
+    second: MSi_27
+  - first:
+      213: 3175318743810807294
+    second: MSi_28
+  - first:
+      213: 8683341212784071985
+    second: MSi_29
+  - first:
+      213: -5890201905412159018
+    second: MSi_30
+  - first:
+      213: 7658143323480599662
+    second: MSi_31
+  - first:
+      213: -4334356526417912637
+    second: MSi_32
+  - first:
+      213: -7694292026948396417
+    second: MSi_33
+  - first:
+      213: 8057457668884078990
+    second: MSi_34
+  - first:
+      213: 1599284374716497527
+    second: MSi_35
+  - first:
+      213: -2254099026360310449
+    second: MSi_36
+  - first:
+      213: 8533812713356514423
+    second: MSi_37
+  - first:
+      213: 4539759759935181677
+    second: MSi_38
+  - first:
+      213: 9173613742203396148
+    second: MSi_39
+  - first:
+      213: 2626122027317184749
+    second: MSi_40
+  - first:
+      213: 7480304090289847589
+    second: MSi_41
+  - first:
+      213: -8440028596091759424
+    second: MSi_42
+  - first:
+      213: 5566381972417397436
+    second: MSi_43
+  - first:
+      213: -1990615497926973706
+    second: MSi_44
+  - first:
+      213: 4837332064824395557
+    second: MSi_45
+  - first:
+      213: -6675968643645124563
+    second: MSi_46
+  - first:
+      213: -7350492231606122544
+    second: MSi_47
+  - first:
+      213: -6079641034761568591
+    second: MSi_48
+  - first:
+      213: -5270296444089931558
+    second: MSi_49
+  - first:
+      213: -8210430034021203422
+    second: MSi_50
+  - first:
+      213: 8799018222656480891
+    second: MSi_51
+  - first:
+      213: 3393656261045977110
+    second: MSi_52
+  - first:
+      213: -6984298928576138697
+    second: MSi_53
+  - first:
+      213: 7959695876998735355
+    second: MSi_54
+  - first:
+      213: 6351066864100515925
+    second: MSi_55
+  - first:
+      213: -5339955388196672274
+    second: MSi_56
+  - first:
+      213: -1777438567372680170
+    second: MSi_57
+  - first:
+      213: -8132298033983985498
+    second: MSi_58
+  - first:
+      213: 2775665061030870350
+    second: MSi_59
+  - first:
+      213: 6360869690386023990
+    second: MSi_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MSi_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 152
+        width: 180
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa0768010fd3b090800000000000000
+      internalID: -8019821315887789405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_1
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 228
+        width: 103
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3fa0610ce205890800000000000000
+      internalID: -7471420379269237837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_2
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 227
+        width: 77
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f97e83d61ed4f40800000000000000
+      internalID: 5714471361425416083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_3
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 293
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 211a0b0d2926c3680800000000000000
+      internalID: -8774029591318585070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_4
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 307
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ad76945f6c760e0800000000000000
+      internalID: -2276632329811666344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_5
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 228
+        width: 24
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1492b90b37463890800000000000000
+      internalID: -7478711812310789092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_6
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 189
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b839b283e31ba44d0800000000000000
+      internalID: -3149510108603772021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_7
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 216
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd197bed049e4d290800000000000000
+      internalID: -7866406184285662756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_8
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 189
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 124145792992b6c90800000000000000
+      internalID: -7175595871703919583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_9
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 189
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91719dc9c11736090800000000000000
+      internalID: -8042460141849077991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_10
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 188
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 150ca73274342a180800000000000000
+      internalID: -9105641523772735407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_11
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 188
+        width: 25
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009327533c086fcd0800000000000000
+      internalID: -2524688965190928128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_12
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 216
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e936e3299c81730800000000000000
+      internalID: 3970144701476216362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_13
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 189
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aebba3e9336895840800000000000000
+      internalID: 5213345599914163178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_14
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 176
+        width: 30
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a895b2e26b7913550800000000000000
+      internalID: 6138854575797131658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_15
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 188
+        width: 48
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25978cd7a12fc2680800000000000000
+      internalID: -8778375378058577582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_16
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 157
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7c9c61546b18b530800000000000000
+      internalID: 3870873997401693307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_17
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 157
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4514fd1d59249b1e0800000000000000
+      internalID: -2181639333245664940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_18
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 157
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6117de7da5abe530800000000000000
+      internalID: 3885381268113133933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_19
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 157
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3110e08c037fd40800000000000000
+      internalID: 5618012695954527171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_20
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 157
+        width: 13
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c348c21b1d0a86fe0800000000000000
+      internalID: -1195528878585772996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_21
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 157
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f78d399719b63680800000000000000
+      internalID: -8775623312878499850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_22
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 157
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6bcc09332f72520800000000000000
+      internalID: 2677374806781638379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_23
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 157
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f812ee0db7fd0e50800000000000000
+      internalID: 6777345405633042680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_24
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 157
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57461093896f36f40800000000000000
+      internalID: 5720687085342516341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_25
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 157
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5803753277be4d520800000000000000
+      internalID: 2726062571392544901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_26
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 157
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a488b31e85f40ba00800000000000000
+      internalID: 770202779434846282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_27
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 94
+        width: 72
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7400e91c1f500f10800000000000000
+      internalID: 2233889989473600639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_28
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 94
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef59b7de29ff01c20800000000000000
+      internalID: 3175318743810807294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_29
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 94
+        width: 43
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1351183a3dc618870800000000000000
+      internalID: 8683341212784071985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_30
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 104
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d9449c139cc14ea0800000000000000
+      internalID: -5890201905412159018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_31
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 94
+        width: 132
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c271337c0374a60800000000000000
+      internalID: 7658143323480599662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_32
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 94
+        width: 44
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ccd6f024b549d3c0800000000000000
+      internalID: -4334356526417912637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_33
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 95
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7ade97ea22683590800000000000000
+      internalID: -7694292026948396417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_34
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 95
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8125924f07d1df60800000000000000
+      internalID: 8057457668884078990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_35
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 94
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77e3fc95aacc13610800000000000000
+      internalID: 1599284374716497527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_36
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 94
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f456d35d0e4d7b0e0800000000000000
+      internalID: -2254099026360310449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_37
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 95
+        width: 11
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 774d35fd2713e6670800000000000000
+      internalID: 8533812713356514423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_38
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 94
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d639c80f277700f30800000000000000
+      internalID: 4539759759935181677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_39
+      rect:
+        serializedVersion: 2
+        x: 499
+        y: 95
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430ecaa38193f4f70800000000000000
+      internalID: 9173613742203396148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 52
+        width: 45
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de8c11fe11cd17420800000000000000
+      internalID: 2626122027317184749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_41
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 53
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52db0a110f06fc760800000000000000
+      internalID: 7480304090289847589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_42
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 52
+        width: 74
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4dfc385befeda80800000000000000
+      internalID: -8440028596091759424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_43
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 53
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb2c31679e2cf3d40800000000000000
+      internalID: 5566381972417397436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_44
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 53
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6eca950c9ef54e0800000000000000
+      internalID: -1990615497926973706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_45
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 79
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 527077832e7a12340800000000000000
+      internalID: 4837332064824395557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_46
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 53
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20d2efa3e13a53a0800000000000000
+      internalID: -6675968643645124563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_47
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 53
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d749da824ecdf990800000000000000
+      internalID: -7350492231606122544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_48
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 44
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bef521b0b6c0aba0800000000000000
+      internalID: -6079641034761568591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_49
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 52
+        width: 68
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8e30dae452cd6b0800000000000000
+      internalID: -5270296444089931558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_50
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 53
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 222c7f08261be0e80800000000000000
+      internalID: -8210430034021203422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_51
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 52
+        width: 65
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76e0ad44746c1a70800000000000000
+      internalID: 8799018222656480891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_52
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 53
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6100d699360b81f20800000000000000
+      internalID: 3393656261045977110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_53
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 53
+        width: 43
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 732f31df029c21f90800000000000000
+      internalID: -6984298928576138697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_54
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 52
+        width: 26
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf5a6a45a35867e60800000000000000
+      internalID: 7959695876998735355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_55
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 52
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550277bd9a5832850800000000000000
+      internalID: 6351066864100515925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_56
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 79
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eecaa12eddaa4e5b0800000000000000
+      internalID: -5339955388196672274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_57
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 53
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6141cad4a054557e0800000000000000
+      internalID: -1777438567372680170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_58
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 52
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8e6cc5606442f80800000000000000
+      internalID: -8132298033983985498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_59
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 53
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d353abaa4258620800000000000000
+      internalID: 2775665061030870350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSi_60
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 0
+        width: 241
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63602063849564850800000000000000
+      internalID: 6360869690386023990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MSi_0: -8019821315887789405
+      MSi_1: -7471420379269237837
+      MSi_10: -9105641523772735407
+      MSi_11: -2524688965190928128
+      MSi_12: 3970144701476216362
+      MSi_13: 5213345599914163178
+      MSi_14: 6138854575797131658
+      MSi_15: -8778375378058577582
+      MSi_16: 3870873997401693307
+      MSi_17: -2181639333245664940
+      MSi_18: 3885381268113133933
+      MSi_19: 5618012695954527171
+      MSi_2: 5714471361425416083
+      MSi_20: -1195528878585772996
+      MSi_21: -8775623312878499850
+      MSi_22: 2677374806781638379
+      MSi_23: 6777345405633042680
+      MSi_24: 5720687085342516341
+      MSi_25: 2726062571392544901
+      MSi_26: 770202779434846282
+      MSi_27: 2233889989473600639
+      MSi_28: 3175318743810807294
+      MSi_29: 8683341212784071985
+      MSi_3: -8774029591318585070
+      MSi_30: -5890201905412159018
+      MSi_31: 7658143323480599662
+      MSi_32: -4334356526417912637
+      MSi_33: -7694292026948396417
+      MSi_34: 8057457668884078990
+      MSi_35: 1599284374716497527
+      MSi_36: -2254099026360310449
+      MSi_37: 8533812713356514423
+      MSi_38: 4539759759935181677
+      MSi_39: 9173613742203396148
+      MSi_4: -2276632329811666344
+      MSi_40: 2626122027317184749
+      MSi_41: 7480304090289847589
+      MSi_42: -8440028596091759424
+      MSi_43: 5566381972417397436
+      MSi_44: -1990615497926973706
+      MSi_45: 4837332064824395557
+      MSi_46: -6675968643645124563
+      MSi_47: -7350492231606122544
+      MSi_48: -6079641034761568591
+      MSi_49: -5270296444089931558
+      MSi_5: -7478711812310789092
+      MSi_50: -8210430034021203422
+      MSi_51: 8799018222656480891
+      MSi_52: 3393656261045977110
+      MSi_53: -6984298928576138697
+      MSi_54: 7959695876998735355
+      MSi_55: 6351066864100515925
+      MSi_56: -5339955388196672274
+      MSi_57: -1777438567372680170
+      MSi_58: -8132298033983985498
+      MSi_59: 2775665061030870350
+      MSi_6: -3149510108603772021
+      MSi_60: 6360869690386023990
+      MSi_7: -7866406184285662756
+      MSi_8: -7175595871703919583
+      MSi_9: -8042460141849077991
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

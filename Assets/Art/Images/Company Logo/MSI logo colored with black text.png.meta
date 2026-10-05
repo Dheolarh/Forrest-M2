@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: 26135120a2e1d7941af7d8507a6ed9d1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7549654356242025660
+    second: MSI logo colored with black text_0
+  - first:
+      213: -8969334898098092537
+    second: MSI logo colored with black text_1
+  - first:
+      213: 560555306862742089
+    second: MSI logo colored with black text_2
+  - first:
+      213: 20782871796008366
+    second: MSI logo colored with black text_3
+  - first:
+      213: -6740098431813437503
+    second: MSI logo colored with black text_4
+  - first:
+      213: -8518662607151763083
+    second: MSI logo colored with black text_5
+  - first:
+      213: -1160572384235151297
+    second: MSI logo colored with black text_6
+  - first:
+      213: -1028612919674486973
+    second: MSI logo colored with black text_7
+  - first:
+      213: -7671668332673714765
+    second: MSI logo colored with black text_8
+  - first:
+      213: 1274588262581862236
+    second: MSI logo colored with black text_9
+  - first:
+      213: 6764834451929067007
+    second: MSI logo colored with black text_10
+  - first:
+      213: -8641718841366909552
+    second: MSI logo colored with black text_11
+  - first:
+      213: -529017300154276818
+    second: MSI logo colored with black text_12
+  - first:
+      213: -1948423180055362847
+    second: MSI logo colored with black text_13
+  - first:
+      213: -2489181722201457295
+    second: MSI logo colored with black text_14
+  - first:
+      213: 4131642145332739098
+    second: MSI logo colored with black text_15
+  - first:
+      213: -7410725877354129448
+    second: MSI logo colored with black text_16
+  - first:
+      213: -6857001772574545031
+    second: MSI logo colored with black text_17
+  - first:
+      213: -358707967787006547
+    second: MSI logo colored with black text_18
+  - first:
+      213: 6769754978143568275
+    second: MSI logo colored with black text_19
+  - first:
+      213: 4420712113801631009
+    second: MSI logo colored with black text_20
+  - first:
+      213: -1110436123591137830
+    second: MSI logo colored with black text_21
+  - first:
+      213: -631572029694735245
+    second: MSI logo colored with black text_22
+  - first:
+      213: -5014870181063229121
+    second: MSI logo colored with black text_23
+  - first:
+      213: 5372588354965135765
+    second: MSI logo colored with black text_24
+  - first:
+      213: -6547942513275751756
+    second: MSI logo colored with black text_25
+  - first:
+      213: -3138876190343905521
+    second: MSI logo colored with black text_26
+  - first:
+      213: -8135971489351863805
+    second: MSI logo colored with black text_27
+  - first:
+      213: 8114108194868812959
+    second: MSI logo colored with black text_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MSI logo colored with black text_0
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 638
+        width: 340
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443b63fdc5d3a3790800000000000000
+      internalID: -7549654356242025660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_1
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 786
+        width: 193
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70649578e65868380800000000000000
+      internalID: -8969334898098092537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_2
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 783
+        width: 143
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a8386e41e77c700800000000000000
+      internalID: 560555306862742089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_3
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 911
+        width: 50
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea540da69e5d94000800000000000000
+      internalID: 20782871796008366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_4
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 937
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c7b794df2c5672a0800000000000000
+      internalID: -6740098431813437503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_5
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 786
+        width: 40
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571f05b1e71a7c980800000000000000
+      internalID: -8518662607151763083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_6
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 710
+        width: 70
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f302985c091d4efe0800000000000000
+      internalID: -1160572384235151297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_7
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 761
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34fbc67dff1a9b1f0800000000000000
+      internalID: -1028612919674486973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_8
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 709
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5be543c42c88590800000000000000
+      internalID: -7671668332673714765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_9
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 761
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ff212954f30b110800000000000000
+      internalID: 1274588262581862236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_10
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 710
+        width: 49
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd6e87a71581ed50800000000000000
+      internalID: 6764834451929067007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_11
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 709
+        width: 37
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d6683ef72721880800000000000000
+      internalID: -8641718841366909552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_12
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 710
+        width: 16
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24a440819d88a8f0800000000000000
+      internalID: -529017300154276818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_13
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 710
+        width: 49
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2c9a0e07fc5f4e0800000000000000
+      internalID: -1948423180055362847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_14
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 709
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17d79c27966a47dd0800000000000000
+      internalID: -2489181722201457295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_15
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 710
+        width: 16
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c379b04aa865930800000000000000
+      internalID: 4131642145332739098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_16
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 693
+        width: 53
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d713880410d72990800000000000000
+      internalID: -7410725877354129448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_17
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 649
+        width: 9
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b6871c73907d0a0800000000000000
+      internalID: -6857001772574545031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_18
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 648
+        width: 24
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da504f9f00d950bf0800000000000000
+      internalID: -358707967787006547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_19
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 648
+        width: 24
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3910ea0f84003fd50800000000000000
+      internalID: 6769754978143568275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_20
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 684
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 125996dde36895d30800000000000000
+      internalID: 4420712113801631009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_21
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 649
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5a69b9a30f690f0800000000000000
+      internalID: -1110436123591137830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_22
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 648
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c09ffc5943c37f0800000000000000
+      internalID: -631572029694735245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_23
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 649
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f310707e32a976ab0800000000000000
+      internalID: -5014870181063229121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_24
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 648
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591e816c4a44f8a40800000000000000
+      internalID: 5372588354965135765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_25
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 648
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b235860af80125a0800000000000000
+      internalID: -6547942513275751756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_26
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 649
+        width: 8
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0fbe904cb87074d0800000000000000
+      internalID: -3138876190343905521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_27
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 649
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 302f9726909371f80800000000000000
+      internalID: -8135971489351863805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo colored with black text_28
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 648
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9cdd30b96a1b9070800000000000000
+      internalID: 8114108194868812959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MSI logo colored with black text_0: -7549654356242025660
+      MSI logo colored with black text_1: -8969334898098092537
+      MSI logo colored with black text_10: 6764834451929067007
+      MSI logo colored with black text_11: -8641718841366909552
+      MSI logo colored with black text_12: -529017300154276818
+      MSI logo colored with black text_13: -1948423180055362847
+      MSI logo colored with black text_14: -2489181722201457295
+      MSI logo colored with black text_15: 4131642145332739098
+      MSI logo colored with black text_16: -7410725877354129448
+      MSI logo colored with black text_17: -6857001772574545031
+      MSI logo colored with black text_18: -358707967787006547
+      MSI logo colored with black text_19: 6769754978143568275
+      MSI logo colored with black text_2: 560555306862742089
+      MSI logo colored with black text_20: 4420712113801631009
+      MSI logo colored with black text_21: -1110436123591137830
+      MSI logo colored with black text_22: -631572029694735245
+      MSI logo colored with black text_23: -5014870181063229121
+      MSI logo colored with black text_24: 5372588354965135765
+      MSI logo colored with black text_25: -6547942513275751756
+      MSI logo colored with black text_26: -3138876190343905521
+      MSI logo colored with black text_27: -8135971489351863805
+      MSI logo colored with black text_28: 8114108194868812959
+      MSI logo colored with black text_3: 20782871796008366
+      MSI logo colored with black text_4: -6740098431813437503
+      MSI logo colored with black text_5: -8518662607151763083
+      MSI logo colored with black text_6: -1160572384235151297
+      MSI logo colored with black text_7: -1028612919674486973
+      MSI logo colored with black text_8: -7671668332673714765
+      MSI logo colored with black text_9: 1274588262581862236
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

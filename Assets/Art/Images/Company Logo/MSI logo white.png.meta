@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: d852f256c776a5b4da1a13db207cf6ea
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8484408345746630700
+    second: MSI logo white_0
+  - first:
+      213: -4996061495651393802
+    second: MSI logo white_1
+  - first:
+      213: 6150535475762305106
+    second: MSI logo white_2
+  - first:
+      213: 8384620873971415285
+    second: MSI logo white_3
+  - first:
+      213: 8347827353224059311
+    second: MSI logo white_4
+  - first:
+      213: 6130924493493455351
+    second: MSI logo white_5
+  - first:
+      213: -6981630873604565213
+    second: MSI logo white_6
+  - first:
+      213: 5979475622445244776
+    second: MSI logo white_7
+  - first:
+      213: 4476218027845541338
+    second: MSI logo white_8
+  - first:
+      213: 2316446756040378391
+    second: MSI logo white_9
+  - first:
+      213: 506816384225301594
+    second: MSI logo white_10
+  - first:
+      213: 1394991292930414892
+    second: MSI logo white_11
+  - first:
+      213: -3388703497562586813
+    second: MSI logo white_12
+  - first:
+      213: -1930431628420728338
+    second: MSI logo white_13
+  - first:
+      213: -1758769597464927765
+    second: MSI logo white_14
+  - first:
+      213: 8587152763624453086
+    second: MSI logo white_15
+  - first:
+      213: 8760949376271576587
+    second: MSI logo white_16
+  - first:
+      213: 8404180546473709633
+    second: MSI logo white_17
+  - first:
+      213: 3578214885579161245
+    second: MSI logo white_18
+  - first:
+      213: -747004328378183565
+    second: MSI logo white_19
+  - first:
+      213: -1923165599909891166
+    second: MSI logo white_20
+  - first:
+      213: 7335798304732606035
+    second: MSI logo white_21
+  - first:
+      213: 2852654250175278437
+    second: MSI logo white_22
+  - first:
+      213: -7087526992397772934
+    second: MSI logo white_23
+  - first:
+      213: 7280992070756860565
+    second: MSI logo white_24
+  - first:
+      213: 3958013349387486412
+    second: MSI logo white_25
+  - first:
+      213: 7930216973379290783
+    second: MSI logo white_26
+  - first:
+      213: -2991193794463568047
+    second: MSI logo white_27
+  - first:
+      213: 5197939194208250114
+    second: MSI logo white_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MSI logo white_0
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 638
+        width: 340
+        height: 340
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c286699207caeb570800000000000000
+      internalID: 8484408345746630700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_1
+      rect:
+        serializedVersion: 2
+        x: 723
+        y: 786
+        width: 193
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe11bb3a8c6aaab0800000000000000
+      internalID: -4996061495651393802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_2
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 783
+        width: 143
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2581043ad671b5550800000000000000
+      internalID: 6150535475762305106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_3
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 911
+        width: 50
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f83461e2482c5470800000000000000
+      internalID: 8384620873971415285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_4
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 937
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa99533cfb079d370800000000000000
+      internalID: 8347827353224059311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_5
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 786
+        width: 40
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f94b63085b651550800000000000000
+      internalID: 6130924493493455351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_6
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 710
+        width: 70
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32756e1f5b34c1f90800000000000000
+      internalID: -6981630873604565213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_7
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 761
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 861e4f2e56d5bf250800000000000000
+      internalID: 5979475622445244776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_8
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 709
+        width: 52
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adddeee8498be1e30800000000000000
+      internalID: 4476218027845541338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_9
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 761
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71884e23d0ca52020800000000000000
+      internalID: 2316446756040378391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_10
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 710
+        width: 49
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a54d814f0d2980700800000000000000
+      internalID: 506816384225301594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_11
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 709
+        width: 37
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2951ef90310c5310800000000000000
+      internalID: 1394991292930414892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_12
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 710
+        width: 16
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34188a28f18e8f0d0800000000000000
+      internalID: -3388703497562586813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_13
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 710
+        width: 49
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9bdcc69aab535e0800000000000000
+      internalID: -1930431628420728338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_14
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 709
+        width: 44
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1a8559e589797e0800000000000000
+      internalID: -1758769597464927765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_15
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 710
+        width: 16
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed379db11f1bb2770800000000000000
+      internalID: 8587152763624453086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_16
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 693
+        width: 53
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ee8db4a05259970800000000000000
+      internalID: 8760949376271576587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_17
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 649
+        width: 9
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14050d40ea5a1a470800000000000000
+      internalID: 8404180546473709633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_18
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 648
+        width: 24
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9ef5f0fa7f58a130800000000000000
+      internalID: 3578214885579161245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_19
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 648
+        width: 24
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 370d659658b12a5f0800000000000000
+      internalID: -747004328378183565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_20
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 684
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a3be15831b8f45e0800000000000000
+      internalID: -1923165599909891166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_21
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 649
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35eef7101bdfdc560800000000000000
+      internalID: 7335798304732606035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_22
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 648
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56da4b03de9a69720800000000000000
+      internalID: 2852654250175278437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_23
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 649
+        width: 18
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77532270cb04ad90800000000000000
+      internalID: -7087526992397772934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_24
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 648
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59206e546b74b0560800000000000000
+      internalID: 7280992070756860565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_25
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 648
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4ce7abb20bde630800000000000000
+      internalID: 3958013349387486412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_26
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 649
+        width: 8
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f96cb0a325acd0e60800000000000000
+      internalID: 7930216973379290783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_27
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 649
+        width: 34
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f65aa87152d76d0800000000000000
+      internalID: -2991193794463568047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MSI logo white_28
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 648
+        width: 32
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209ecd2482ac22840800000000000000
+      internalID: 5197939194208250114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MSI logo white_0: 8484408345746630700
+      MSI logo white_1: -4996061495651393802
+      MSI logo white_10: 506816384225301594
+      MSI logo white_11: 1394991292930414892
+      MSI logo white_12: -3388703497562586813
+      MSI logo white_13: -1930431628420728338
+      MSI logo white_14: -1758769597464927765
+      MSI logo white_15: 8587152763624453086
+      MSI logo white_16: 8760949376271576587
+      MSI logo white_17: 8404180546473709633
+      MSI logo white_18: 3578214885579161245
+      MSI logo white_19: -747004328378183565
+      MSI logo white_2: 6150535475762305106
+      MSI logo white_20: -1923165599909891166
+      MSI logo white_21: 7335798304732606035
+      MSI logo white_22: 2852654250175278437
+      MSI logo white_23: -7087526992397772934
+      MSI logo white_24: 7280992070756860565
+      MSI logo white_25: 3958013349387486412
+      MSI logo white_26: 7930216973379290783
+      MSI logo white_27: -2991193794463568047
+      MSI logo white_28: 5197939194208250114
+      MSI logo white_3: 8384620873971415285
+      MSI logo white_4: 8347827353224059311
+      MSI logo white_5: 6130924493493455351
+      MSI logo white_6: -6981630873604565213
+      MSI logo white_7: 5979475622445244776
+      MSI logo white_8: 4476218027845541338
+      MSI logo white_9: 2316446756040378391
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

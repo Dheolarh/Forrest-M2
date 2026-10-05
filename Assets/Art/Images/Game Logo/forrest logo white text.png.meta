@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: e489403ee970bd4489ef301d58e4161e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8790401491206945298
+    second: forrest logo white text_0
+  - first:
+      213: 180267689672045339
+    second: forrest logo white text_1
+  - first:
+      213: -2004157496873654090
+    second: forrest logo white text_2
+  - first:
+      213: -8878269488515601412
+    second: forrest logo white text_3
+  - first:
+      213: -6047011480650855946
+    second: forrest logo white text_4
+  - first:
+      213: -875110650005428187
+    second: forrest logo white text_5
+  - first:
+      213: -2760271173350318900
+    second: forrest logo white text_6
+  - first:
+      213: 5093000279166357836
+    second: forrest logo white text_7
+  - first:
+      213: 762305063073343607
+    second: forrest logo white text_8
+  - first:
+      213: -2237191587995637510
+    second: forrest logo white text_9
+  - first:
+      213: 6787407342982528207
+    second: forrest logo white text_10
+  - first:
+      213: -1644341664364969430
+    second: forrest logo white text_11
+  - first:
+      213: -445362098576397423
+    second: forrest logo white text_12
+  - first:
+      213: 5755500124964241874
+    second: forrest logo white text_13
+  - first:
+      213: -8565246687647965564
+    second: forrest logo white text_14
+  - first:
+      213: 5962629547407513970
+    second: forrest logo white text_15
+  - first:
+      213: 2629957380319540007
+    second: forrest logo white text_16
+  - first:
+      213: -5301813540791363870
+    second: forrest logo white text_17
+  - first:
+      213: -4812990911019428744
+    second: forrest logo white text_18
+  - first:
+      213: 8571361721784007651
+    second: forrest logo white text_19
+  - first:
+      213: -8437302169493400735
+    second: forrest logo white text_20
+  - first:
+      213: 3985026303605599459
+    second: forrest logo white text_21
+  - first:
+      213: 3461996545673687263
+    second: forrest logo white text_22
+  - first:
+      213: 9073902027250278945
+    second: forrest logo white text_23
+  - first:
+      213: -6680675891072716036
+    second: forrest logo white text_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: forrest logo white text_0
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 654
+        width: 280
+        height: 280
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5cb83da68320680800000000000000
+      internalID: -8790401491206945298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_1
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 770
+        width: 74
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b13f1673280708200800000000000000
+      internalID: 180267689672045339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_2
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 767
+        width: 87
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8e8e4006dcf24e0800000000000000
+      internalID: -2004157496873654090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_3
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 770
+        width: 167
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfba6d470fc0ac480800000000000000
+      internalID: -8878269488515601412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_4
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 767
+        width: 155
+        height: 125
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f9c817c813b41ca0800000000000000
+      internalID: -6047011480650855946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_5
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 770
+        width: 88
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528e347108bfad3f0800000000000000
+      internalID: -875110650005428187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_6
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 862
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc14bc0efb81b9d0800000000000000
+      internalID: -2760271173350318900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_7
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 862
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c411da025c8fda640800000000000000
+      internalID: 5093000279166357836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_8
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 697
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778e7fe7a60449a00800000000000000
+      internalID: 762305063073343607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_9
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 697
+        width: 31
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af827079a16e3f0e0800000000000000
+      internalID: -2237191587995637510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_10
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 696
+        width: 74
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fccf9586407b13e50800000000000000
+      internalID: 6787407342982528207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_11
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 694
+        width: 39
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22c626e7ff1e29e0800000000000000
+      internalID: -1644341664364969430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_12
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 697
+        width: 32
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b6eede781c1d9f0800000000000000
+      internalID: -445362098576397423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_13
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 697
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d1c535aed4afdf40800000000000000
+      internalID: 5755500124964241874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_14
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 694
+        width: 39
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ed629a481222980800000000000000
+      internalID: -8565246687647965564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_15
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 695
+        width: 35
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27919746bf38fb250800000000000000
+      internalID: 5962629547407513970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_16
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 696
+        width: 39
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 723fc54ad4c7f7420800000000000000
+      internalID: 2629957380319540007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_17
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 697
+        width: 31
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e656c3ccac2c66b0800000000000000
+      internalID: -5301813540791363870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_18
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 697
+        width: 32
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874d0894442d43db0800000000000000
+      internalID: -4812990911019428744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_19
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 697
+        width: 32
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ebf05ca21893f670800000000000000
+      internalID: 8571361721784007651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_20
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 716
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16396bc216ea8ea80800000000000000
+      internalID: -8437302169493400735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_21
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 697
+        width: 45
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eceffe3f48ad4730800000000000000
+      internalID: 3985026303605599459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_22
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 696
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd0728e048b7b0030800000000000000
+      internalID: 3461996545673687263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_23
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 696
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12223f471d9fced70800000000000000
+      internalID: 9073902027250278945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: forrest logo white text_24
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 696
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2381d3ca87943a0800000000000000
+      internalID: -6680675891072716036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      forrest logo white text_0: -8790401491206945298
+      forrest logo white text_1: 180267689672045339
+      forrest logo white text_10: 6787407342982528207
+      forrest logo white text_11: -1644341664364969430
+      forrest logo white text_12: -445362098576397423
+      forrest logo white text_13: 5755500124964241874
+      forrest logo white text_14: -8565246687647965564
+      forrest logo white text_15: 5962629547407513970
+      forrest logo white text_16: 2629957380319540007
+      forrest logo white text_17: -5301813540791363870
+      forrest logo white text_18: -4812990911019428744
+      forrest logo white text_19: 8571361721784007651
+      forrest logo white text_2: -2004157496873654090
+      forrest logo white text_20: -8437302169493400735
+      forrest logo white text_21: 3985026303605599459
+      forrest logo white text_22: 3461996545673687263
+      forrest logo white text_23: 9073902027250278945
+      forrest logo white text_24: -6680675891072716036
+      forrest logo white text_3: -8878269488515601412
+      forrest logo white text_4: -6047011480650855946
+      forrest logo white text_5: -875110650005428187
+      forrest logo white text_6: -2760271173350318900
+      forrest logo white text_7: 5093000279166357836
+      forrest logo white text_8: 762305063073343607
+      forrest logo white text_9: -2237191587995637510
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
