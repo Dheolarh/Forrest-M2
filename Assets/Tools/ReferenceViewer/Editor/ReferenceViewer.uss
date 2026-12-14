@@ -1,0 +1,54 @@
+.reference-viewer-root {
+    flex-grow: 1;
+}
+
+.reference-viewer-filebar {
+    flex-direction: row;
+    align-items: center;
+    padding: 4px 6px;
+    background-color: #303030;
+}
+
+.reference-viewer-controls {
+    flex-direction: row;
+    align-items: center;
+    padding: 4px 6px;
+    background-color: #303030;
+    border-top-width: 1px;
+    border-top-color: #1c1c1c;
+}
+
+.reference-viewer-button {
+    min-width: 36px;
+    height: 24px;
+    margin-right: 5px;
+    padding-left: 8px;
+    padding-right: 8px;
+}
+
+.reference-viewer-open {
+    min-width: 100px;
+}
+
+.reference-viewer-info {
+    flex-grow: 1;
+    min-width: 0;
+    unity-text-align: middle-right;
+    color: #c7c7c7;
+    margin-right: 8px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.reference-viewer-viewport {
+    flex-grow: 1;
+    position: relative;
+    overflow: hidden;
+    background-color: #252525;
+}
+
+.reference-viewer-image {
+    position: absolute;
+    background-color: white;
+}

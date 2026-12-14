@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using LeTai.TrueShadow.PluginInterfaces;
+using MPUIKIT;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -93,6 +94,8 @@ public partial class TrueShadow
 
         if (casterMaterialProvider != null)
             provided = casterMaterialProvider.GetTrueShadowCasterMaterial();
+        else if (Graphic is MPImage mpImage)
+            provided = mpImage.materialForRendering;
 
 #if TMP_PRESENT
         else if (Graphic is TMPro.TextMeshProUGUI

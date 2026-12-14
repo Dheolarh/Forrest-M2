@@ -1,0 +1,65 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:Style src="ForrestGameScreen.uss" />
+    <ui:VisualElement name="viewport" class="viewport">
+        <ui:VisualElement name="phone" class="phone">
+            <ui:Button name="backButton" text="‹" class="back-arrow" />
+            <ui:VisualElement name="gemPill" class="gem-pill">
+                <ui:VisualElement name="gem" class="gem-art" />
+                <ui:Label text="198" class="gem-count" />
+                <ui:VisualElement name="plusButton" class="plus-button"><ui:Label text="+" /></ui:VisualElement>
+            </ui:VisualElement>
+
+            <ui:VisualElement name="youCard" class="player-card you-card">
+                <ui:VisualElement name="youAvatar" class="avatar avatar-you" />
+                <ui:Label text="You" class="player-label" />
+                <ui:Label text="18" class="score-pill you-score" />
+            </ui:VisualElement>
+            <ui:VisualElement name="opponentCard" class="player-card opponent-card">
+                <ui:VisualElement name="opponentAvatar" class="avatar avatar-opponent" />
+                <ui:Label text="Alex_912" class="player-label" />
+                <ui:Label text="24" class="score-pill opponent-score" />
+            </ui:VisualElement>
+
+            <ui:VisualElement name="turnScore" class="turn-score">
+                <ui:Label text="7 + 3 (TL)" class="turn-score-main" />
+                <ui:Label text="× 6 (bonus)" class="turn-score-sub" />
+            </ui:VisualElement>
+            <ui:Label text="on this turn" class="turn-caption" />
+            <ui:VisualElement class="separator separator-left" />
+            <ui:VisualElement name="bonusButton" class="bonus-button"><ui:Label text="+" /></ui:VisualElement>
+            <ui:Label text="Add bonus" class="bonus-caption" />
+            <ui:VisualElement class="separator separator-right" />
+            <ui:Label text="71 tiles left" class="tiles-left" />
+            <ui:VisualElement class="tiles-track"><ui:VisualElement class="tiles-fill" /></ui:VisualElement>
+
+            <ui:VisualElement name="board" class="board" />
+            <ui:VisualElement name="rack" class="rack" />
+
+            <ui:VisualElement name="hintButton" class="square-button button-hint">
+                <ui:Label text="⇲" class="square-icon" />
+                <ui:VisualElement name="hintCost" class="button-cost">
+                    <ui:VisualElement name="hintGem" class="mini-gem" />
+                    <ui:Label text="20" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="freeButton" class="square-button button-free">
+                <ui:Label text="💡" class="square-icon" />
+                <ui:Label text="Free" class="button-cost free-cost" />
+            </ui:VisualElement>
+            <ui:VisualElement name="submitWrap" class="submit-wrap">
+                <ui:VisualElement name="submitButton" class="submit-button"><ui:Label text="Submit" class="submit-label" /></ui:VisualElement>
+                <ui:Label text="◉ 11:59" class="timer-label" />
+            </ui:VisualElement>
+            <ui:VisualElement name="swapButton" class="square-button button-swap">
+                <ui:Label text="⇄" class="square-icon" />
+                <ui:VisualElement class="button-cost">
+                    <ui:VisualElement name="swapGem" class="mini-gem" />
+                    <ui:Label text="20" />
+                </ui:VisualElement>
+            </ui:VisualElement>
+            <ui:VisualElement name="shuffleButton" class="square-button button-shuffle">
+                <ui:Label text="🔀" class="square-icon" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

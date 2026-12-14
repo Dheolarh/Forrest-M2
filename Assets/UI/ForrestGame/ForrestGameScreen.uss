@@ -1,0 +1,62 @@
+.viewport { flex: 1; align-items: center; justify-content: center; background-color: #8fd2fb; }
+.phone { position: relative; width: 307px; height: 677px; overflow: hidden; border-radius: 16px; border-width: 2px; border-color: #3563d6; background-color: #1c3f9f; }
+* { -unity-font: url("project://database/Assets/Art/Fonts/FredokaOne-Regular.ttf"); color: white; }
+.back-arrow { position: absolute; left: 12px; top: 12px; width: 28px; height: 34px; padding: 0; border-width: 0; background-color: transparent; color: #4fa8ff; font-size: 29px; }
+.gem-pill { position: absolute; left: 187px; top: 13px; width: 109px; height: 28px; flex-direction: row; align-items: center; padding-left: 7px; border-radius: 8px; border-width: 2px; border-color: #3563d6; background-color: #1d3c9a; }
+.gem-art { width: 20px; height: 22px; margin-right: 3px; }
+.gem-count { flex-grow: 1; font-size: 15px; -unity-text-align: middle-center; }
+.plus-button { width: 23px; height: 23px; align-items: center; justify-content: center; margin: 0 1px 0 0; padding: 0; border-radius: 4px; border-width: 1px; border-color: #1d7d16; background-color: #3bc52d; }
+.plus-button > Label { color: white; font-size: 21px; }
+.player-card { position: absolute; top: 68px; width: 144px; height: 100px; border-radius: 10px; border-width: 2px; border-color: #284fbd; background-color: #244fc0; }
+.you-card { left: 6px; }
+.opponent-card { left: 157px; background-color: #1f3a9a; }
+.avatar { position: absolute; top: -13px; width: 58px; height: 58px; overflow: hidden; border-radius: 30px; border-width: 2px; border-color: #4cc2ff; background-color: #2b57c9; }
+.avatar-art { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+.avatar-you { left: 43px; }
+.avatar-opponent { left: 43px; border-color: #4cc2ff; background-color: #f2c24a; }
+.player-label { position: absolute; top: 55px; width: 100%; font-size: 14px; -unity-text-align: middle-center; }
+.score-pill { position: absolute; top: 75px; left: 28px; width: 85px; height: 23px; border-radius: 5px; background-color: #0f2169; color: #65e2f4; font-size: 17px; letter-spacing: 0.5px; -unity-text-align: middle-center; }
+.opponent-score { background-color: #0f1f66; }
+.turn-score { position: absolute; left: 11px; top: 187px; width: 86px; height: 30px; align-items: center; justify-content: center; border-radius: 5px; background-color: #142872; }
+.turn-score-main { font-size: 8px; color: #c7d7ff; }
+.turn-score-sub { font-size: 8px; color: #c7d7ff; }
+.turn-caption { position: absolute; left: 11px; top: 224px; width: 86px; font-size: 9px; color: #b9c9ff; -unity-text-align: middle-center; }
+.separator { position: absolute; top: 196px; width: 1px; height: 34px; background-color: #2e4db4; }
+.separator-left { left: 100px; }
+.separator-right { left: 203px; }
+.bonus-button { position: absolute; left: 133px; top: 168px; width: 38px; height: 38px; align-items: center; justify-content: center; border-radius: 8px; border-width: 2px; border-color: white; background-color: #10246f; color: #8fefff; font-size: 26px; }
+.bonus-button > Label { color: #8fefff; font-size: 26px; }
+.bonus-caption { position: absolute; left: 123px; top: 224px; width: 58px; font-size: 9px; color: #b9c9ff; -unity-text-align: middle-center; }
+.tiles-left { position: absolute; left: 211px; top: 195px; width: 84px; font-size: 11px; -unity-text-align: middle-center; }
+.tiles-track { position: absolute; left: 211px; top: 219px; width: 80px; height: 4px; border-radius: 2px; background-color: #0f2169; }
+.tiles-fill { width: 20%; height: 100%; border-radius: 2px; background-color: #43b7ff; }
+.board { position: absolute; left: 8px; top: 248px; width: 292px; height: 292px; flex-direction: column; padding: 1px; border-radius: 4px; background-color: #0e1a5a; }
+.board-row { flex: 1; flex-direction: row; }
+.cell { position: relative; flex: 1; align-items: center; justify-content: center; margin: 0.75px; border-radius: 2px; background-color: #16267a; color: white; font-size: 6.5px; }
+.cell.TW { background-color: #b23a9e; }
+.cell.DW { background-color: #a83a64; }
+.cell.TL { background-color: #2f9a73; }
+.cell.DL { background-color: #2c68d2; }
+.premium-label { font-size: 6.5px; color: white; -unity-text-align: middle-center; }
+.tile { position: absolute; left: 0; right: 0; top: 0; bottom: 0; align-items: center; justify-content: center; border-radius: 2px; background-color: #ffb52c; border-width: 1px; border-color: #ffe38d; }
+.tile-letter { font-size: 12px; color: white; }
+.tile-value { position: absolute; right: 1px; top: 0; font-size: 5px; color: white; }
+.rack { position: absolute; left: 1px; top: 558px; width: 305px; height: 47px; flex-direction: row; align-items: center; padding: 3px 4px; border-radius: 10px; border-width: 2px; border-color: #ffd067; background-color: #e9a11e; }
+.rack-tile { flex-shrink: 0; width: 38px; height: 38px; align-items: center; justify-content: center; margin-right: 3px; border-radius: 7px; background-color: #f5b72a; }
+.rack-letter { font-size: 23px; color: white; }
+.rack-value { position: absolute; right: 4px; top: 2px; font-size: 8px; color: white; }
+.rack-empty { width: 38px; height: 38px; flex-shrink: 0; margin-right: 3px; border-radius: 7px; background-color: #2a49ab; }
+.square-button { position: absolute; top: 612px; width: 42px; height: 50px; align-items: center; justify-content: center; border-radius: 9px; border-width: 2px; border-color: #ffcf63; background-color: #e5a323; color: white; }
+.button-hint { left: 7px; }
+.button-free { left: 55px; background-color: #e5a323; }
+.button-swap { left: 211px; border-color: #7fe3f0; background-color: #24a5bd; }
+.button-shuffle { left: 259px; border-color: #7fe3f0; background-color: #24a5bd; }
+.square-icon { flex-grow: 1; font-size: 23px; -unity-text-align: middle-center; }
+.button-cost { width: 100%; height: 13px; flex-direction: row; align-items: center; justify-content: center; border-radius: 0 0 7px 7px; background-color: #18307f; font-size: 10px; }
+.button-cost > Label { font-size: 10px; }
+.free-cost { background-color: #1f87d8; }
+.mini-gem { width: 9px; height: 10px; margin-right: 2px; }
+.submit-wrap { position: absolute; left: 102px; top: 612px; width: 104px; height: 56px; }
+.submit-button { width: 104px; height: 33px; align-items: center; justify-content: center; border-radius: 8px 8px 0 0; border-width: 2px; border-color: #7ff06b; background-color: #45bd31; }
+.submit-label { color: white; font-size: 16px; }
+.timer-label { width: 104px; height: 20px; padding-top: 3px; border-radius: 0 0 8px 8px; background-color: #18307f; font-size: 10px; -unity-text-align: middle-center; }

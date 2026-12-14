@@ -2,6 +2,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using DG.Tweening;
+using Forest.Core;
 
 namespace Forest.UI.Splash
 {
@@ -83,6 +84,12 @@ namespace Forest.UI.Splash
         [Tooltip("Optional PlayerProfilePanelController on the separate Profile Canvas.")]
         [SerializeField] private PlayerProfilePanelController profilePanel;
 
+        [Tooltip("Optional Introduction panel displayed after profile creation showing the player's first name.")]
+        [SerializeField] private IntroductionPanelController introductionPanel;
+
+        [Tooltip("If true, always displays the onboarding profile panel even if a saved profile already exists (useful for testing).")]
+        [SerializeField] private bool alwaysShowProfile = false;
+
         [Header("Next Scenes (Age-Based Routing)")]
         [Tooltip("Menu scene to load for adults / older players (Age > 8) on subsequent launches.")]
         [SerializeField] private string adultMenuSceneName = "Menu";
@@ -99,8 +106,8 @@ namespace Forest.UI.Splash
         [Tooltip("If true, completing the onboarding profile loads the Game scene directly instead of Menu.")]
         [SerializeField] private bool routeToGameOnProfileComplete = true;
 
-        [Tooltip("Age threshold (inclusive). Players at or below this age route to kids scenes.")]
-        [SerializeField] private int kidAgeThreshold = 8;
+        [Tooltip("Age threshold (inclusive). Ages at or below this (8, 9, 10, 11) route to kids scenes. Only '+' (12+) routes to adult scenes.")]
+        [SerializeField] private int kidAgeThreshold = 11;
 
         private Coroutine sequenceCoroutine;
         private SpriteRenderer companyLogoSpriteRenderer;
@@ -326,18 +333,17 @@ namespace Forest.UI.Splash
                     .WaitForCompletion();
             }
 
-            // 9. Check player profile or pop up Player Profile panel (First launch)
-            bool hasProfile = PlayerPrefs.HasKey(PlayerProfilePanelController.PlayerNameKey)
-                              && PlayerPrefs.HasKey(PlayerProfilePanelController.PlayerAgeKey)
-                              && PlayerPrefs.GetString(PlayerProfilePanelController.PlayerNameKey).Trim().Length >= 3;
+            // 9. Check player profile or pop up Player Profile panel (First launch or forced)
+            bool hasProfile = PlayerProfile.HasValidProfile();
 
             string targetScene = adultMenuSceneName;
 
-            if (hasProfile)
+            if (hasProfile && !alwaysShowProfile)
             {
-                int savedAge = PlayerPrefs.GetInt(PlayerProfilePanelController.PlayerAgeKey, 10);
-                targetScene = savedAge <= kidAgeThreshold ? kidMenuSceneName : adultMenuSceneName;
-                Debug.Log($"[SplashScreenController] Existing profile found. Age={savedAge}. Routing to menu: {targetScene}");
+                int savedAge = PlayerProfile.PlayerAge;
+                bool isKid = IsKid(savedAge);
+                targetScene = isKid ? kidMenuSceneName : adultMenuSceneName;
+                Debug.Log($"[SplashScreenController] Existing profile found. Age={savedAge}, IsKid={isKid}. Routing to menu: {targetScene}");
 
                 // Smooth transition overlay out to the routed menu scene
                 if (transitionOverlayGroup != null)
@@ -348,19 +354,32 @@ namespace Forest.UI.Splash
                         .WaitForCompletion();
                 }
 
-                SceneManager.LoadSceneAsync(targetScene);
+                AsyncOperation asyncLoad = SceneManager.LoadSceneAsync(targetScene);
+                while (!asyncLoad.isDone)
+                {
+                    yield return null;
+                }
             }
             else if (profilePanel != null)
             {
-                // First-time launch: pop up profile panel on separate canvas
+                // Ensure Info Canvas root is active
+                var parentCanvas = profilePanel.GetComponentInParent<Canvas>(true);
+                if (parentCanvas != null && !parentCanvas.gameObject.activeSelf)
+                {
+                    parentCanvas.gameObject.SetActive(true);
+                }
+
                 bool profileDone = false;
+                string completedName = string.Empty;
                 profilePanel.OnProfileCompleted += (name, age) =>
                 {
+                    completedName = name;
+                    bool isKid = IsKid(age);
                     targetScene = routeToGameOnProfileComplete
-                        ? (age <= kidAgeThreshold ? kidGameSceneName : adultGameSceneName)
-                        : (age <= kidAgeThreshold ? kidMenuSceneName : adultMenuSceneName);
+                        ? (isKid ? kidGameSceneName : adultGameSceneName)
+                        : (isKid ? kidMenuSceneName : adultMenuSceneName);
 
-                    Debug.Log($"[SplashScreenController] New profile created. Age={age}. Routing immediately to game scene: {targetScene}");
+                    Debug.Log($"[SplashScreenController] Profile configured. Name='{name}', Age={age}, IsKid={isKid}. Routing to: {targetScene}");
                     profileDone = true;
                 };
 
@@ -368,8 +387,18 @@ namespace Forest.UI.Splash
 
                 yield return new WaitUntil(() => profileDone);
 
-                // As requested: 0.1s delay already occurred on accept click, now immediately load the game scene
-                SceneManager.LoadSceneAsync(targetScene);
+                profilePanel.HidePanel();
+
+                if (introductionPanel != null)
+                {
+                    yield return introductionPanel.ShowIntroductionRoutine(completedName);
+                }
+
+                AsyncOperation asyncLoad = SceneManager.LoadSceneAsync(targetScene);
+                while (!asyncLoad.isDone)
+                {
+                    yield return null;
+                }
             }
             else
             {
@@ -382,8 +411,29 @@ namespace Forest.UI.Splash
                         .WaitForCompletion();
                 }
 
-                SceneManager.LoadSceneAsync(targetScene);
+                AsyncOperation asyncLoad = SceneManager.LoadSceneAsync(targetScene);
+                while (!asyncLoad.isDone)
+                {
+                    yield return null;
+                }
             }
         }
+
+        private bool IsKid(int age)
+        {
+            // Age 11 and below (8, 9, 10, 11) routes to KidsMenu / KidGame.
+            // Only '+' (12+) routes to adult Menu / Game.
+            int threshold = kidAgeThreshold > 0 ? kidAgeThreshold : 11;
+            return age <= threshold;
+        }
+
+#if UNITY_EDITOR
+        [ContextMenu("Clear Saved Profile (Test First Launch)")]
+        private void ClearSavedProfile()
+        {
+            PlayerProfile.Clear();
+            Debug.Log("[SplashScreenController] Cleared PlayerProfile data.");
+        }
+#endif
     }
 }

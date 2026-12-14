@@ -4,6 +4,8 @@ using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 using TMPro;
 using DG.Tweening;
+using Forest.AISystem;
+using Forest.GameSystem;
 
 namespace Forest.UI.Menu
 {
@@ -39,6 +41,12 @@ namespace Forest.UI.Menu
 
         [Tooltip("Name of the scene to load (must be included in Build Settings > Scenes In Build).")]
         [SerializeField] private string gameSceneName = "Game";
+
+        [Header("Prototype AI Matchmaking")]
+        [SerializeField] private GameMode selectedGameMode = GameMode.Standard;
+        [SerializeField] private GameLevel startingLevel = GameLevel.Level1;
+        [SerializeField] [Range(1, 3)] private int aiOpponentCount = 1;
+        [SerializeField] private AIAvatarCatalog aiAvatarCatalog;
 
         [Header("Animation Tuning")]
         [SerializeField] private float modalTransitionDuration = 0.35f;
@@ -113,6 +121,11 @@ namespace Forest.UI.Menu
 
         #region Matchmaking Flow
 
+        public void SetGameMode(GameMode mode)
+        {
+            selectedGameMode = mode;
+        }
+
         public void OpenMatchmaking()
         {
             OpenModal(matchmakingGroup, matchmakingTransform);
@@ -140,6 +153,7 @@ namespace Forest.UI.Menu
 
             isLoadingScene = true;
             matchmakingRoutine = null;
+            AIMatchmaker.CreatePrototypeMatch(selectedGameMode, startingLevel, aiOpponentCount, aiAvatarCatalog);
             SceneManager.LoadSceneAsync(gameSceneName);
         }
 

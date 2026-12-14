@@ -1,0 +1,609 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 84c6194a49f293b4aab3705ae443f224, type: 3}
+  m_Name: PictureCardCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::Forest.GameSystem.Cards.PictureCardCatalog
+  cards:
+  - cardId: ant
+    cardName: Ant
+    sprite: {fileID: 21300000, guid: 98b2e3f44b6eff947ae1c32dff0e30ec, type: 3}
+    pointValue: 4
+    trickinessLevel: 0
+    targetWords:
+    - MARCH
+    - LEGS
+    - RED
+    isJoker: 0
+  - cardId: banana
+    cardName: Banana
+    sprite: {fileID: 21300000, guid: 8b334403de502554fa61ba8f8744b17d, type: 3}
+    pointValue: 4
+    trickinessLevel: 0
+    targetWords:
+    - PEEL
+    - RIPEN
+    - YELLOW
+    isJoker: 0
+  - cardId: baobab
+    cardName: Baobab
+    sprite: {fileID: 21300000, guid: 799d1f08aef37744c896e87dd2dceaa4, type: 3}
+    pointValue: 8
+    trickinessLevel: 2
+    targetWords:
+    - HOLLOW
+    - STORE
+    - SHADE
+    isJoker: 0
+  - cardId: bee
+    cardName: Bee
+    sprite: {fileID: 21300000, guid: e26981bc21bb10c419d4856ff2d86c61, type: 3}
+    pointValue: 3
+    trickinessLevel: 0
+    targetWords:
+    - WING
+    - BUZZ
+    - HONEY
+    isJoker: 0
+  - cardId: birds
+    cardName: Birds
+    sprite: {fileID: 21300000, guid: 79d49aca51d77134d9c82e66292b8c55, type: 3}
+    pointValue: 4
+    trickinessLevel: 0
+    targetWords:
+    - WING
+    - FLY
+    - FLOCK
+    isJoker: 0
+  - cardId: boar
+    cardName: Boar
+    sprite: {fileID: 21300000, guid: 57c4f9278edc9ff4abf7651af4bd62ef, type: 3}
+    pointValue: 5
+    trickinessLevel: 1
+    targetWords:
+    - TUSK
+    - DIG
+    - MUD
+    isJoker: 0
+  - cardId: camel
+    cardName: Camel
+    sprite: {fileID: 21300000, guid: 714be7ca325322b49a7662c67ac5c540, type: 3}
+    pointValue: 5
+    trickinessLevel: 1
+    targetWords:
+    - HUMP
+    - CARRY
+    - DESERT
+    isJoker: 0
+  - cardId: cashew
+    cardName: Cashew
+    sprite: {fileID: 21300000, guid: 94055a6ca0e0938438aeb4be974a26ab, type: 3}
+    pointValue: 5
+    trickinessLevel: 1
+    targetWords:
+    - SHELL
+    - GROW
+    - ROAST
+    isJoker: 0
+  - cardId: chameleon
+    cardName: Chameleon
+    sprite: {fileID: 21300000, guid: 16dc0daa70d3cf74c901e95118c0e17e, type: 3}
+    pointValue: 8
+    trickinessLevel: 2
+    targetWords:
+    - TONGUE
+    - CHANGE
+    - BRANCH
+    isJoker: 0
+  - cardId: chimpanzee
+    cardName: Chimpanzee
+    sprite: {fileID: 21300000, guid: 0e819077eb5e9814d9f1bf3355ae51b4, type: 3}
+    pointValue: 7
+    trickinessLevel: 1
+    targetWords:
+    - HAND
+    - SWING
+    - FRUIT
+    isJoker: 0
+  - cardId: clock
+    cardName: Clock
+    sprite: {fileID: 21300000, guid: 01867fc47b684e04a9a228ce9d719224, type: 3}
+    pointValue: 5
+    trickinessLevel: 1
+    targetWords:
+    - HAND
+    - TICK
+    - TIME
+    isJoker: 0
+  - cardId: coconut
+    cardName: Coconut
+    sprite: {fileID: 21300000, guid: f766910d4170b37498f89e3d8881a1dd, type: 3}
+    pointValue: 4
+    trickinessLevel: 0
+    targetWords:
+    - SHELL
+    - FALL
+    - PALM
+    isJoker: 0
+  - cardId: cow
+    cardName: Cow
+    sprite: {fileID: 21300000, guid: 5c9b0eec6cd9fdf49bb5ce49ae5c0c94, type: 3}
+    pointValue: 3
+    trickinessLevel: 0
+    targetWords:
+    - HORN
+    - GRAZE
+    - MILK
+    isJoker: 0
+  - cardId: crocodile
+    cardName: Crocodile
+    sprite: {fileID: 21300000, guid: d4570a713f2488942a3fe0491087cddb, type: 3}
+    pointValue: 5
+    trickinessLevel: 1
+    targetWords:
+    - JAW
+    - SNAP
+    - MUD
+    isJoker: 0
+  - cardId: deer
+    cardName: Deer
+    sprite: {fileID: 21300000, guid: be7dd4d3a2b29e240b5f5aa4a5b77aa9, type: 3}
+    pointValue: 4
+    trickinessLevel: 0
+    targetWords:
+    - HOOF
+    - RUN
+    - FAWN
+    isJoker: 0
+  - cardId: eagle
+    cardName: Eagle
+    sprite: {fileID: 21300000, guid: c679307d4f4975b46a737787715374dc, type: 3}
+    pointValue: 6
+    trickinessLevel: 1
+    targetWords:
+    - TALON
+    - SOAR
+    - SKY
+    isJoker: 0
+  - cardId: earth
+    cardName: Earth
+    sprite: {fileID: 21300000, guid: e20176f24f484df48b90ffce3187c6e7, type: 3}
+    pointValue: 5
+    trickinessLevel: 1
+    targetWords:
+    - SOIL
+    - SPIN
+    - MOON
+    isJoker: 0
+  - cardId: elephant
+    cardName: Elephant
+    sprite: {fileID: 21300000, guid: 561c7e9c26eab4a4790956704a883266, type: 3}
+    pointValue: 6
+    trickinessLevel: 1
+    targetWords:
+    - TUSK
+    - SPLASH
+    - CALF
+    isJoker: 0
+  - cardId: feather
+    cardName: Feather
+    sprite: {fileID: 21300000, guid: e5b6ab6f93d30bb46885d4daf8189122, type: 3}
+    pointValue: 5
+    trickinessLevel: 1
+    targetWords:
+    - QUILL
+    - FLOAT
+    - BIRD
+    isJoker: 0
+  - cardId: forrest
+    cardName: Forrest
+    sprite: {fileID: 21300000, guid: b0e0a0ae5d54d7c4b9707869ccec1eeb, type: 3}
+    pointValue: 20
+    trickinessLevel: 3
+    targetWords: []
+    isJoker: 1
+  - cardId: frog
+    cardName: Frog
+    sprite: {fileID: 21300000, guid: 1e234bde77769884997d1252163443cd, type: 3}
+    pointValue: 5
+    trickinessLevel: 1
+    targetWords:
+    - EYES
+    - HOP
+    - TADPOLE
+    isJoker: 0
+  - cardId: gorilla
+    cardName: Gorilla
+    sprite: {fileID: 21300000, guid: 419188174215a7c4c9dde793fc342f8f, type: 3}
+    pointValue: 5
+    trickinessLevel: 1
+    targetWords:
+    - FUR
+    - CLIMB
+    - TROOP
+    isJoker: 0
+  - cardId: grasshopper
+    cardName: Grasshopper
+    sprite: {fileID: 21300000, guid: 4758b7fc21779284f8455b61355fc269, type: 3}
+    pointValue: 6
+    trickinessLevel: 1
+    targetWords:
+    - WINGS
+    - JUMP
+    - GRASS
+    isJoker: 0
+  - cardId: hare
+    cardName: Hare
+    sprite: {fileID: 21300000, guid: 62e4721c3103dac4d9648d4f3bddc7f6, type: 3}
+    pointValue: 5
+    trickinessLevel: 1
+    targetWords:
+    - EAR
+    - HOP
+    - FIELD
+    isJoker: 0
+  - cardId: harmattan
+    cardName: Harmattan
+    sprite: {fileID: 21300000, guid: 357676797e3d9d64c8b3c03ba9401eef, type: 3}
+    pointValue: 8
+    trickinessLevel: 2
+    targetWords:
+    - DUST
+    - BLOW
+    - HAZE
+    isJoker: 0
+  - cardId: hornbill
+    cardName: Hornbill
+    sprite: {fileID: 21300000, guid: 7acf81e1b14e96c46a4dd4854489d99f, type: 3}
+    pointValue: 8
+    trickinessLevel: 2
+    targetWords:
+    - BEAK
+    - CALL
+    - FRUIT
+    isJoker: 0
+  - cardId: joker
+    cardName: Joker
+    sprite: {fileID: 21300000, guid: acc170b9f019b7443a0628e88a173ecb, type: 3}
+    pointValue: 20
+    trickinessLevel: 3
+    targetWords: []
+    isJoker: 1
+  - cardId: ladybug
+    cardName: Ladybug
+    sprite: {fileID: 21300000, guid: 71513d752fbd2564a876d9d35b4f4705, type: 3}
+    pointValue: 5
+    trickinessLevel: 1
+    targetWords:
+    - SPOT
+    - FLY
+    - LEAF
+    isJoker: 0
+  - cardId: landscape
+    cardName: Landscape
+    sprite: {fileID: 21300000, guid: 9a9609b17bcd6b4478acbedc1aebbf47, type: 3}
+    pointValue: 9
+    trickinessLevel: 2
+    targetWords:
+    - HILL
+    - SPREAD
+    - SKY
+    isJoker: 0
+  - cardId: leaf
+    cardName: Leaf
+    sprite: {fileID: 21300000, guid: a3433b852f174404ebc8ce10e81d6f31, type: 3}
+    pointValue: 3
+    trickinessLevel: 0
+    targetWords:
+    - VEIN
+    - FALL
+    - GREEN
+    isJoker: 0
+  - cardId: leopard
+    cardName: Leopard
+    sprite: {fileID: 21300000, guid: 6d7cba898fb5b224d9d531d91678cfa0, type: 3}
+    pointValue: 5
+    trickinessLevel: 1
+    targetWords:
+    - SPOT
+    - CLIMB
+    - TREE
+    isJoker: 0
+  - cardId: lion
+    cardName: Lion
+    sprite: {fileID: 21300000, guid: 55c90286d6871164296674911d31a6a1, type: 3}
+    pointValue: 4
+    trickinessLevel: 0
+    targetWords:
+    - MANE
+    - ROAR
+    - PRIDE
+    isJoker: 0
+  - cardId: location
+    cardName: Location
+    sprite: {fileID: 21300000, guid: c7c392ddc6b6d1b43bf750a66acb88cc, type: 3}
+    pointValue: 10
+    trickinessLevel: 2
+    targetWords:
+    - MAP
+    - FIND
+    - PLACE
+    isJoker: 0
+  - cardId: monitor_lizard
+    cardName: Monitor Lizard
+    sprite: {fileID: 21300000, guid: 6b55436627709a64b99291b731ef05a6, type: 3}
+    pointValue: 6
+    trickinessLevel: 1
+    targetWords:
+    - CLAW
+    - BITE
+    - SLIME
+    isJoker: 0
+  - cardId: monkey
+    cardName: Monkey
+    sprite: {fileID: 21300000, guid: b04a4218531fc7045a04eaf4b19b68d7, type: 3}
+    pointValue: 4
+    trickinessLevel: 0
+    targetWords:
+    - TAIL
+    - SWING
+    - BANANA
+    isJoker: 0
+  - cardId: mountain_goat
+    cardName: Mountain Goat
+    sprite: {fileID: 21300000, guid: 9a220e21b223c984d87ddd2f28fcac2f, type: 3}
+    pointValue: 4
+    trickinessLevel: 0
+    targetWords:
+    - HERD
+    - CLIMB
+    - WEED
+    isJoker: 0
+  - cardId: mouse
+    cardName: Mouse
+    sprite: {fileID: 21300000, guid: e34845a41fc54c545a272465a7b4673c, type: 3}
+    pointValue: 3
+    trickinessLevel: 0
+    targetWords:
+    - MICE
+    - BITE
+    - RAT
+    isJoker: 0
+  - cardId: nectar
+    cardName: Nectar
+    sprite: {fileID: 21300000, guid: ed673142443b765418c3e02c40341870, type: 3}
+    pointValue: 7
+    trickinessLevel: 1
+    targetWords:
+    - FLOWER
+    - PETAL
+    - BEE
+    isJoker: 0
+  - cardId: orange
+    cardName: Orange
+    sprite: {fileID: 21300000, guid: cbdf5d85829f12d40a5b7cc5b5f2ad78, type: 3}
+    pointValue: 4
+    trickinessLevel: 0
+    targetWords:
+    - SWEET
+    - SEED
+    - FOOD
+    isJoker: 0
+  - cardId: pangolin
+    cardName: Pangolin
+    sprite: {fileID: 21300000, guid: bc35586fd831e7348a66dc18b97d0680, type: 3}
+    pointValue: 8
+    trickinessLevel: 2
+    targetWords:
+    - SCALE
+    - CURL
+    - TERMITE
+    isJoker: 0
+  - cardId: people
+    cardName: People
+    sprite: {fileID: 21300000, guid: cf0b40c55d3b0b24aae42ff8c41b4290, type: 3}
+    pointValue: 6
+    trickinessLevel: 1
+    targetWords:
+    - FACE
+    - TALK
+    - FAMILY
+    isJoker: 0
+  - cardId: poop
+    cardName: Poop
+    sprite: {fileID: 21300000, guid: 3b55a1e5dfb99a94c91709b6ef8e8334, type: 3}
+    pointValue: 4
+    trickinessLevel: 0
+    targetWords:
+    - SMELL
+    - FEED
+    - SOIL
+    isJoker: 0
+  - cardId: porcupine
+    cardName: Porcupine
+    sprite: {fileID: 21300000, guid: e97be529a124e5545b2bc1762cce65e0, type: 3}
+    pointValue: 7
+    trickinessLevel: 1
+    targetWords:
+    - QUILL
+    - DIG
+    - BURROW
+    isJoker: 0
+  - cardId: rainfall
+    cardName: Rainfall
+    sprite: {fileID: 21300000, guid: 222ac8051ec346a4ea30ed2fcc244cc4, type: 3}
+    pointValue: 5
+    trickinessLevel: 1
+    targetWords:
+    - DROP
+    - POUR
+    - CLOUD
+    isJoker: 0
+  - cardId: river
+    cardName: River
+    sprite: {fileID: 21300000, guid: 8bb6e2552cbfbd046997087d994787cd, type: 3}
+    pointValue: 3
+    trickinessLevel: 0
+    targetWords:
+    - BANK
+    - FLOW
+    - FISH
+    isJoker: 0
+  - cardId: rose
+    cardName: Rose
+    sprite: {fileID: 21300000, guid: dfb7b8b738f34f34cb555ba3214ebcd1, type: 3}
+    pointValue: 4
+    trickinessLevel: 0
+    targetWords:
+    - THORN
+    - BLOOM
+    - PETAL
+    isJoker: 0
+  - cardId: snake
+    cardName: Snake
+    sprite: {fileID: 21300000, guid: af1fd8064c1fb3c4c90a1a26fb8c6c6b, type: 3}
+    pointValue: 3
+    trickinessLevel: 0
+    targetWords:
+    - FANG
+    - CRAWL
+    - COBRA
+    isJoker: 0
+  - cardId: sprout
+    cardName: Sprout
+    sprite: {fileID: 21300000, guid: 95219033f6fa5b141a731f4a82508c37, type: 3}
+    pointValue: 5
+    trickinessLevel: 1
+    targetWords:
+    - STEM
+    - GROW
+    - SEED
+    isJoker: 0
+  - cardId: squirrel
+    cardName: Squirrel
+    sprite: {fileID: 21300000, guid: c75688a37eb4ba24498d9f4d334f2350, type: 3}
+    pointValue: 6
+    trickinessLevel: 1
+    targetWords:
+    - TAIL
+    - CLIMB
+    - NUT
+    isJoker: 0
+  - cardId: stag-beetle
+    cardName: Stag-beetle
+    sprite: {fileID: 21300000, guid: 774e915d09a145a468b8f301a4311049, type: 3}
+    pointValue: 7
+    trickinessLevel: 1
+    targetWords:
+    - HORN
+    - DIG
+    - LOG
+    isJoker: 0
+  - cardId: sunrise
+    cardName: Sunrise
+    sprite: {fileID: 21300000, guid: f31fed6f28a14db4babb3719101d0fe1, type: 3}
+    pointValue: 6
+    trickinessLevel: 1
+    targetWords:
+    - LIGHT
+    - RISE
+    - DAWN
+    isJoker: 0
+  - cardId: thinking_man
+    cardName: Thinking Man
+    sprite: {fileID: 21300000, guid: 16899a89daf491f49b9c69faed99a4aa, type: 3}
+    pointValue: 6
+    trickinessLevel: 1
+    targetWords:
+    - CHIN
+    - WONDER
+    - IDEA
+    isJoker: 0
+  - cardId: toad
+    cardName: Toad
+    sprite: {fileID: 21300000, guid: b084e17a5fe93b641bfedf4d64dbd8ec, type: 3}
+    pointValue: 3
+    trickinessLevel: 0
+    targetWords:
+    - SKIN
+    - CROAK
+    - POND
+    isJoker: 0
+  - cardId: tortoise
+    cardName: Tortoise
+    sprite: {fileID: 21300000, guid: 789ef693fad83bc458a5785ef03cc087, type: 3}
+    pointValue: 6
+    trickinessLevel: 1
+    targetWords:
+    - SHELL
+    - CRAWL
+    - STORY
+    isJoker: 0
+  - cardId: tree
+    cardName: Tree
+    sprite: {fileID: 21300000, guid: f344b5523e57a3547bf192321077d6de, type: 3}
+    pointValue: 3
+    trickinessLevel: 0
+    targetWords:
+    - BRANCH
+    - GROW
+    - SHADE
+    isJoker: 0
+  - cardId: tree_stump
+    cardName: Tree Stump
+    sprite: {fileID: 21300000, guid: 4c68dee8b299d5846abc1eb32268f57e, type: 3}
+    pointValue: 6
+    trickinessLevel: 1
+    targetWords:
+    - RING
+    - ROT
+    - MOSS
+    isJoker: 0
+  - cardId: trunk
+    cardName: Trunk
+    sprite: {fileID: 21300000, guid: 85728f04501a83e4d94cf2aa331dbcca, type: 3}
+    pointValue: 5
+    trickinessLevel: 1
+    targetWords:
+    - BARK
+    - WOOD
+    - ROOT
+    isJoker: 0
+  - cardId: watermelon
+    cardName: Watermelon
+    sprite: {fileID: 21300000, guid: 136af7970bcaa5e4a9815b9de382c038, type: 3}
+    pointValue: 6
+    trickinessLevel: 1
+    targetWords:
+    - SEED
+    - GROW
+    - JUICE
+    isJoker: 0
+  - cardId: weaver_bird
+    cardName: Weaver Bird
+    sprite: {fileID: 21300000, guid: b9cd0c71ab8612844822238b5ea15c73, type: 3}
+    pointValue: 7
+    trickinessLevel: 1
+    targetWords:
+    - BEAK
+    - WEAVE
+    - NEST
+    isJoker: 0
+  - cardId: wolf
+    cardName: Wolf
+    sprite: {fileID: 21300000, guid: 82d66bfb7ad0e404f8231a415da17a43, type: 3}
+    pointValue: 4
+    trickinessLevel: 0
+    targetWords:
+    - FUR
+    - HOWL
+    - PACK
+    isJoker: 0
