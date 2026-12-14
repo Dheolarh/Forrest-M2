@@ -334,47 +334,6 @@ namespace Forest.GameSystem
             return true;
         }
 
-        public void GiveLocalJokerForTest()
-        {
-            if (pictureCardCatalog == null || pictureCardCatalog.Cards == null) return;
-            MatchPlayerInfo local = MatchSession.GetLocalPlayer();
-            PlayerCardHand hand = local != null ? GetPlayerHand(local.boardIndex) : null;
-            if (hand == null) return;
-
-            PictureCardDefinition joker = null;
-            for (int i = 0; i < pictureCardCatalog.Cards.Count; i++)
-            {
-                if (pictureCardCatalog.Cards[i] != null && pictureCardCatalog.Cards[i].isJoker)
-                {
-                    joker = pictureCardCatalog.Cards[i];
-                    break;
-                }
-            }
-
-            if (joker == null) return;
-            cardDeck?.TryTakeSpecificCard(joker);
-            hand.AddCard(joker);
-            hand.MoveToFront(hand.Cards.Count - 1);
-            OnLocalHandChanged?.Invoke();
-            NotifyActiveCardChanged(hand.ActiveCard);
-        }
-
-        private void NotifyActiveCardChanged(PictureCardDefinition activeCard)
-        {
-            if (activeCard != null && activeCard.isJoker && !_isActiveCardHeld)
-            {
-                _isJokerTimerActive = true;
-                _jokerRemainingSeconds = JokerDurationSeconds;
-            }
-            else if (activeCard == null || !activeCard.isJoker)
-            {
-                _isJokerTimerActive = false;
-                _jokerRemainingSeconds = 0f;
-            }
-
-            OnActiveCardChanged?.Invoke(activeCard);
-        }
-
         public void NotifyLocalWordPlayed()
         {
             _lastActionWasDiscard = false;
