@@ -11,6 +11,7 @@ namespace Forest.UI.Game
     public struct PlayerHudSlot
     {
         public Image avatarImage;
+        public Image avatarBackgroundImage;
         public TextMeshProUGUI nameText;
         public TextMeshProUGUI pointsText;
     }
@@ -233,6 +234,16 @@ namespace Forest.UI.Game
             if (slot.avatarImage != null && info.avatar != null)
             {
                 slot.avatarImage.sprite = info.avatar;
+            }
+
+            Image bgImage = slot.avatarBackgroundImage;
+            if (bgImage == null && slot.avatarImage != null && slot.avatarImage.transform.parent != null)
+            {
+                slot.avatarImage.transform.parent.TryGetComponent(out bgImage);
+            }
+            if (bgImage != null)
+            {
+                bgImage.color = info.avatarBgColor;
             }
 
             if (slot.nameText != null)

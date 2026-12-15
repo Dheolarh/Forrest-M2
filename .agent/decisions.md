@@ -54,3 +54,5 @@ TrueShadow detects MPUIKit.MPImage casters and uses their materialForRendering s
 50: Implemented Level 3 Card Actions: Hold (20s face-down cooldown), Discard (moves active card to UsedCards without auto-draw, leaving an empty '+' slot; 1-word or 30s cooldown), and Buy via CardMarketController (tapping '+' opens Card Market, pays card weight in coins, max 1 in Shelter + 1 after Shelter, not right after Hold).
 
 51: Implemented Level 3 Rescue! via RescueController and TileRackController.SwapLocalTiles: Level 3 only, 1 Rescue in first 5 cards + 1 in last 3, opens Rescue Frame to select 2 rack tiles and swap them with the TileBag.
+
+52: Added MatchmakingPanelController (orbiting search icon, green ring wave pulse, 3-dot wave, 2s prototype search, opponent background color transition + avatar swap animation), paired AvatarEntry (name + sprite) in AIAvatarCatalog, and excludeAvatar filtering in AIProfileGenerator/AIMatchmaker.

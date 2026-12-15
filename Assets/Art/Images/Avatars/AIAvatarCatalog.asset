@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9027a45f7519584e8603b9bd5d4fb0b, type: 3}
+  m_Name: AIAvatarCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::Forest.AISystem.AIAvatarCatalog
+  avatars:
+  - {fileID: 21300000, guid: 4b2fa0f8994015f4895956cd4f824e4d, type: 3}
+  - {fileID: 21300000, guid: c4b1941a24533a5409305ffef75a1dd3, type: 3}
+  - {fileID: 21300000, guid: ec99bf7e3b6192446a06275f163aae71, type: 3}
+  - {fileID: 21300000, guid: 4bbcfac5c80e0bb42a66410d30836c19, type: 3}
+  - {fileID: 21300000, guid: f2f035256f97e0a4dafaa94abe668d76, type: 3}
+  - {fileID: 21300000, guid: b7c25db26837ac947b704607e7060e3d, type: 3}
+  - {fileID: 21300000, guid: f8b5e11d161633b4cb1ace8f97db5711, type: 3}
+  - {fileID: 21300000, guid: c5cf1b7f3a975fa459ee8aa5041afb1c, type: 3}
+  - {fileID: 21300000, guid: 9d7b2868a13221445935eee518a800af, type: 3}
+  - {fileID: 21300000, guid: 8de155ab7bc0b5a47ada4be26389757a, type: 3}
+  - {fileID: 21300000, guid: c8232f9225f7ea44f81d7b3936fbf64b, type: 3}
+  - {fileID: 21300000, guid: db6632ec6d8c07c4a93fb7d4b149c314, type: 3}
+  - {fileID: 21300000, guid: 381a70862c39ec74e86bc769e758efa2, type: 3}
+  - {fileID: 21300000, guid: d17a3645b8784664bab8fee0430116cf, type: 3}
+  - {fileID: 21300000, guid: b83bf3bdd2edd354da59a42250109143, type: 3}
+  - {fileID: 21300000, guid: a4edcec8504838d42b99165a6b20b8a0, type: 3}
+  - {fileID: 21300000, guid: cfa4c88f4b93795419530017df820260, type: 3}
+  - {fileID: 21300000, guid: b5d0ed7b307e40c4db7c11895e18f5f4, type: 3}
+  - {fileID: 21300000, guid: e87383f8b61161344965595173b966c6, type: 3}
+  - {fileID: 21300000, guid: fbb3c9bd542666b428d0e10b8b8cf044, type: 3}
+  - {fileID: 21300000, guid: c232f3f10815d2c49a01d5a035c3ade9, type: 3}
+  - {fileID: 21300000, guid: 4eea6400b3d9e064ab2e55c4d2c761cb, type: 3}
+  - {fileID: 21300000, guid: 90ae859744ccdf14abc2d307f0c6cf75, type: 3}
+  - {fileID: 21300000, guid: e4c72ca4fb0da3c4caa1eb0da5ce2e7d, type: 3}
+  - {fileID: 21300000, guid: 7fcdb5ba87c3017459728faa09c6bf50, type: 3}
+  - {fileID: 21300000, guid: d9c777c609a5e0e42b92c46f39166a80, type: 3}
+  - {fileID: 21300000, guid: 18724ecb2b4fc884ca7ac7410fedc6e1, type: 3}
+  - {fileID: 21300000, guid: 9c83c9a3edd2c514ba6440b7a109a0a7, type: 3}
+  - {fileID: 21300000, guid: da3c91e7c600d004c9c744970632388e, type: 3}
+  - {fileID: 21300000, guid: d3f86d42c15f74b44b534fe313f87ca5, type: 3}
+  - {fileID: 21300000, guid: 7f5eb97bd629a18428a0fea5c5daae21, type: 3}
+  - {fileID: 21300000, guid: b2976ac79b898bf41917da1539f27853, type: 3}
+  - {fileID: 21300000, guid: 6f045c33b11f7cf4dbce015a575f2c42, type: 3}
+  - {fileID: 21300000, guid: b38a540a51477574c9ffb94a9fb80acb, type: 3}
+  - {fileID: 21300000, guid: e692e5506add54d4c9ef20d81642b038, type: 3}
+  - {fileID: 21300000, guid: b1f7dd33142c5a545aa8b6853d7514e6, type: 3}
+  - {fileID: 21300000, guid: 3f2d8eda90f2f4c49874f13b17fea1c9, type: 3}
+  - {fileID: 21300000, guid: 1827b1a7c7e63d242a42376e506cc8e7, type: 3}
+  - {fileID: 21300000, guid: 6e6929b35c692f14ba0cb84d4d99eaf7, type: 3}
+  - {fileID: 21300000, guid: 83bcde0ea379c7440ab159d300dc804b, type: 3}
+  - {fileID: 21300000, guid: 08b50fa52089a6941b176d2cf56afc72, type: 3}
+  - {fileID: 21300000, guid: 1f267fc8971c1af43af5bfbd812858c9, type: 3}
+  - {fileID: 21300000, guid: 48b932a91e425ae4692221e28406b246, type: 3}
+  - {fileID: 21300000, guid: 75666aa03a5b9514da17a1affee73b60, type: 3}
+  - {fileID: 21300000, guid: f6a16c8ee83699c4a91741c7839a27bb, type: 3}
+  - {fileID: 21300000, guid: 8a80a8b029792cc4b8c1419384f43769, type: 3}
+  - {fileID: 21300000, guid: 18524f61c10f9264986ed929acdfb3a8, type: 3}
+  - {fileID: 21300000, guid: 1fce18987ceded244896d89671d8c930, type: 3}
+  - {fileID: 21300000, guid: bb3341581feb18e43b4c3a70dc209316, type: 3}
+  - {fileID: 21300000, guid: 6b7490aa6a2ba82478839b33590b25cd, type: 3}
+  shortNames:
+  - Lucy
+  - John
+  - Maya
+  - Liam
+  - Zoe
+  - Noah
+  - Emma
+  - Leo
+  - Aria
+  - Eli
+  - Nora
+  - Sam
+  - Lily
+  - Max
+  - Ruby
+  - Owen

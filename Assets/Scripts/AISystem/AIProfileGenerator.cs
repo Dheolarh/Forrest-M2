@@ -23,32 +23,72 @@ namespace Forest.AISystem
             GameMode mode,
             int count,
             AIAvatarCatalog catalog = null,
-            int startingBoardIndex = 1)
+            int startingBoardIndex = 1,
+            Sprite excludeAvatar = null)
         {
             int clampedCount = Mathf.Clamp(count, 1, 3);
             var results = new List<MatchPlayerInfo>(clampedCount);
+            GetAgeRange(mode, out int minAge, out int maxAge);
+
+            if (catalog != null && catalog.Entries != null && catalog.Entries.Count > 0)
+            {
+                List<AvatarEntry> validEntries = new List<AvatarEntry>(catalog.Entries.Count);
+                for (int i = 0; i < catalog.Entries.Count; i++)
+                {
+                    if (catalog.Entries[i].avatar != null && catalog.Entries[i].avatar != excludeAvatar)
+                    {
+                        validEntries.Add(catalog.Entries[i]);
+                    }
+                }
+
+                if (validEntries.Count > 0)
+                {
+                    List<int> entryIndices = BuildShuffledIndices(validEntries.Count);
+                    for (int i = 0; i < clampedCount; i++)
+                    {
+                        AvatarEntry picked = validEntries[entryIndices[i % entryIndices.Count]];
+                        string aiName = string.IsNullOrWhiteSpace(picked.name) ? picked.avatar.name : picked.name;
+                        int aiAge = Random.Range(minAge, maxAge + 1);
+                        string id = $"ai_{i + 1}_{aiName.ToLowerInvariant()}";
+                        results.Add(new MatchPlayerInfo(id, aiName, aiAge, picked.avatar, isAI: true, boardIndex: startingBoardIndex + i, points: 0));
+                    }
+                    return results;
+                }
+            }
 
             IReadOnlyList<string> namePool = (catalog != null && catalog.ShortNames != null && catalog.ShortNames.Count > 0)
                 ? catalog.ShortNames
                 : DefaultShortNames;
 
-            IReadOnlyList<Sprite> avatarPool = catalog != null ? catalog.Avatars : null;
+            List<Sprite> filteredAvatars = null;
+            if (catalog != null && catalog.Avatars != null && catalog.Avatars.Count > 0)
+            {
+                filteredAvatars = new List<Sprite>(catalog.Avatars.Count);
+                for (int i = 0; i < catalog.Avatars.Count; i++)
+                {
+                    if (catalog.Avatars[i] != null && catalog.Avatars[i] != excludeAvatar)
+                    {
+                        filteredAvatars.Add(catalog.Avatars[i]);
+                    }
+                }
+            }
 
             List<int> nameIndices = BuildShuffledIndices(namePool.Count);
-            List<int> avatarIndices = avatarPool != null && avatarPool.Count > 0
-                ? BuildShuffledIndices(avatarPool.Count)
+            List<int> avatarIndices = filteredAvatars != null && filteredAvatars.Count > 0
+                ? BuildShuffledIndices(filteredAvatars.Count)
                 : null;
-
-            GetAgeRange(mode, out int minAge, out int maxAge);
 
             for (int i = 0; i < clampedCount; i++)
             {
-                string aiName = namePool[nameIndices[i % nameIndices.Count]];
-                int aiAge = Random.Range(minAge, maxAge + 1);
                 Sprite aiAvatar = avatarIndices != null
-                    ? avatarPool[avatarIndices[i % avatarIndices.Count]]
+                    ? filteredAvatars[avatarIndices[i % avatarIndices.Count]]
                     : null;
 
+                string aiName = (aiAvatar != null && !string.IsNullOrWhiteSpace(aiAvatar.name))
+                    ? aiAvatar.name
+                    : namePool[nameIndices[i % nameIndices.Count]];
+
+                int aiAge = Random.Range(minAge, maxAge + 1);
                 string id = $"ai_{i + 1}_{aiName.ToLowerInvariant()}";
                 int boardIndex = startingBoardIndex + i;
 

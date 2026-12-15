@@ -127,7 +127,7 @@ namespace Forest.Board
             {
                 cg = ghost.AddComponent<CanvasGroup>();
             }
-            cg.alpha = 0.95f;
+            cg.alpha = 1f;
             cg.blocksRaycasts = false;
             cg.interactable = false;
 

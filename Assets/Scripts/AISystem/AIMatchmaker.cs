@@ -28,7 +28,7 @@ namespace Forest.AISystem
                 boardIndex: 0,
                 points: 0));
 
-            List<MatchPlayerInfo> aiOpponents = AIProfileGenerator.GenerateOpponents(mode, aiOpponentCount, catalog, startingBoardIndex: 1);
+            List<MatchPlayerInfo> aiOpponents = AIProfileGenerator.GenerateOpponents(mode, aiOpponentCount, catalog, startingBoardIndex: 1, excludeAvatar: localPlayerAvatar);
             for (int i = 0; i < aiOpponents.Count; i++)
             {
                 roster.Add(aiOpponents[i]);

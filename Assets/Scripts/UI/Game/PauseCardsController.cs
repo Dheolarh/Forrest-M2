@@ -80,7 +80,17 @@ namespace Forest.UI.Game
         private void Start()
         {
             GameObject root = pauseFrameRoot != null ? pauseFrameRoot : gameObject;
-            root.SetActive(openOnGameStart);
+
+            if (openOnGameStart && SceneCurtainController.Instance != null && SceneCurtainController.Instance.IsTransitioning)
+            {
+                root.SetActive(false);
+                SceneCurtainController.Instance.OnCurtainOpened -= HandleCurtainOpened;
+                SceneCurtainController.Instance.OnCurtainOpened += HandleCurtainOpened;
+            }
+            else
+            {
+                root.SetActive(openOnGameStart);
+            }
 
             SubscribeToGameManager();
             SubscribeToBoardManager();
@@ -88,8 +98,21 @@ namespace Forest.UI.Game
             RefreshGrid();
         }
 
+        private void HandleCurtainOpened()
+        {
+            if (SceneCurtainController.Instance != null)
+            {
+                SceneCurtainController.Instance.OnCurtainOpened -= HandleCurtainOpened;
+            }
+            OpenPauseFrame();
+        }
+
         private void OnDestroy()
         {
+            if (SceneCurtainController.Instance != null)
+            {
+                SceneCurtainController.Instance.OnCurtainOpened -= HandleCurtainOpened;
+            }
             KillFrameTweens();
             if (BoardManager.Instance != null)
             {

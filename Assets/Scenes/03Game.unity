@@ -6633,8 +6633,12 @@ MonoBehaviour:
   closeButton: {fileID: 173574715}
   marketTilesContainer: {fileID: 1759961537}
   playerTilesContainer: {fileID: 1890356340}
+  tilePrefab: {fileID: 0}
+  maxMarketTiles: 20
   boardNotifier: {fileID: 1279550456}
   animDuration: 0.2
+  selectedOutlineColor: {r: 0.24, g: 0.78, b: 0.24, a: 1}
+  selectedOutlineWidth: 4
 --- !u!1 &68926386
 GameObject:
   m_ObjectHideFlags: 0
@@ -33183,7 +33187,7 @@ MonoBehaviour:
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 1
+  m_fontStyle: 17
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 1024
   m_textAlignment: 65535
@@ -37624,10 +37628,10 @@ RectTransform:
   - {fileID: 586019534}
   m_Father: {fileID: 551723839}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 340, y: -415.55557}
+  m_SizeDelta: {x: 680, y: 528.8889}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &364091296
 MonoBehaviour:
@@ -63765,10 +63769,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3fa71fb3af959564ea96698ce4252acf, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Forest.AISystem.AIPlayController
-  initialDelaySeconds: 20
-  minThinkSeconds: 20
-  preferredMinSeconds: 35
-  maxThinkSeconds: 90
+  initialDelaySeconds: 10
+  minThinkSeconds: 10
+  preferredMinSeconds: 20
+  maxThinkSeconds: 40
   preferredRangeWeight: 0.8
   sayItSuccessChance: 0.85
   notificationBannerText: {fileID: 1435918426}
@@ -63808,11 +63812,12 @@ MonoBehaviour:
   switchToLevel1: 0
   switchToLevel2: 0
   switchToLevel3: 0
-  give20Coins: 1
+  give20Coins: 0
   finishActiveCard: 0
   exitShelterDealLast3: 0
   triggerAISeedVisit: 0
   bypassShelterForHelp: 0
+  drawJokerCard: 0
   resetHoldBuyDiscardLimits: 0
 --- !u!1 &608535533
 GameObject:
@@ -93270,7 +93275,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &917972939
 RectTransform:
   m_ObjectHideFlags: 0
@@ -108462,7 +108467,7 @@ MonoBehaviour:
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 1
+  m_fontStyle: 17
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 1024
   m_textAlignment: 65535
@@ -135541,10 +135546,10 @@ RectTransform:
   - {fileID: 173574711}
   m_Father: {fileID: 551723839}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0, y: 0}
-  m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchorMin: {x: 0, y: 1}
+  m_AnchorMax: {x: 0, y: 1}
+  m_AnchoredPosition: {x: 340, y: -75.55556}
+  m_SizeDelta: {x: 680, y: 151.11111}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1315441216
 MonoBehaviour:
@@ -153584,10 +153589,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Forest.UI.Game.GameHudController
   localPlayerSlot:
     avatarImage: {fileID: 1940614019}
+    avatarBackgroundImage: {fileID: 593709988}
     nameText: {fileID: 330338976}
     pointsText: {fileID: 206671797}
   opponentSlots:
   - avatarImage: {fileID: 1802495422}
+    avatarBackgroundImage: {fileID: 1441719725}
     nameText: {fileID: 1081894092}
     pointsText: {fileID: 766546037}
   timeText: {fileID: 1096507065}
@@ -179697,7 +179704,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: -448.88892}
   m_Pivot: {x: 0.5, y: 1}
 --- !u!114 &1759961538
 MonoBehaviour:
@@ -192117,7 +192124,7 @@ RectTransform:
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_SizeDelta: {x: -510, y: 0}
   m_Pivot: {x: 0, y: 0.5}
 --- !u!114 &1890356341
 MonoBehaviour:
