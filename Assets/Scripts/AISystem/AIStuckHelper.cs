@@ -38,7 +38,7 @@ namespace Forest.AISystem
 
         public static AIStuckHelpResult NotFound()
         {
-            return new AIStuckHelpResult(false, false, string.Empty, ' ', -1, -1, true, "Sorry, I can't help right now.");
+            return new AIStuckHelpResult(false, false, string.Empty, ' ', -1, -1, true, "Sorry, I have no hint right now.");
         }
     }
 
@@ -144,7 +144,7 @@ namespace Forest.AISystem
 
         private static AIStuckHelpResult BuildFoundResult(bool isCardLink, string word, int col, int row, bool isHorizontal)
         {
-            string msg = $"You can play a {word.Length}-letter word that starts with '{word[0]}'.";
+            string msg = $"Try a word with {word.Length} letters. It starts with '{word[0]}'.";
             return new AIStuckHelpResult(true, isCardLink, word, word[0], col, row, isHorizontal, msg);
         }
 

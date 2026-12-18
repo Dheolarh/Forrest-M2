@@ -225,7 +225,7 @@ namespace Forest.UI.Game
         {
             if (boardNotifier != null)
             {
-                boardNotifier.Show("Joker time's up!");
+                boardNotifier.Show("Joker time is up!");
             }
             RefreshGrid();
         }
@@ -303,6 +303,9 @@ namespace Forest.UI.Game
 
             EnsurePoolSizes(totalCardCount, TotalGridSlots - totalCardCount);
 
+            bool showDiscardSlotAtZero = GameManager.Instance != null && GameManager.Instance.HasPendingDiscardSlot;
+            int cardStartGridIndex = showDiscardSlotAtZero ? 1 : 0;
+
             for (int i = 0; i < spawnedCardSlots.Count; i++)
             {
                 bool active = i < totalCardCount;
@@ -317,7 +320,7 @@ namespace Forest.UI.Game
                     spawnedCardSlots[i].transform.SetParent(cardGridParent, worldPositionStays: false);
                 }
 
-                spawnedCardSlots[i].transform.SetSiblingIndex(i);
+                spawnedCardSlots[i].transform.SetSiblingIndex(cardStartGridIndex + i);
                 bool isUsed = i >= unusedCount;
                 PictureCardDefinition card = isUsed ? usedCards[i - unusedCount] : cards[i];
 
@@ -347,7 +350,9 @@ namespace Forest.UI.Game
                 }
 
                 spawnedEmptySlots[i].interactable = isLevel3;
-                int slotIndex = totalCardCount + i;
+                int slotIndex = (showDiscardSlotAtZero && i == 0)
+                    ? 0
+                    : (showDiscardSlotAtZero ? totalCardCount + i : totalCardCount + i);
                 spawnedEmptySlots[i].transform.SetSiblingIndex(slotIndex);
             }
 
@@ -449,14 +454,15 @@ namespace Forest.UI.Game
 
         private void ResolveLevel3Actions()
         {
+            Transform searchRoot = pauseFrameRoot != null ? pauseFrameRoot.transform : transform;
             if (holdCardButton == null)
             {
-                Transform t = transform.Find("Hold") ?? FindDescendantByName(transform, "Hold");
+                Transform t = searchRoot.Find("Hold") ?? FindDescendantByName(searchRoot, "Hold");
                 if (t != null) holdCardButton = t.GetComponentInChildren<Button>(true);
             }
             if (discardCardButton == null)
             {
-                Transform t = transform.Find("Discard") ?? FindDescendantByName(transform, "Discard");
+                Transform t = searchRoot.Find("Discard") ?? FindDescendantByName(searchRoot, "Discard");
                 if (t != null) discardCardButton = t.GetComponentInChildren<Button>(true);
             }
             if (cardMarket == null) cardMarket = FindFirstObjectByType<CardMarketController>(FindObjectsInactive.Include);
@@ -483,7 +489,7 @@ namespace Forest.UI.Game
             }
             else if (boardNotifier != null)
             {
-                boardNotifier.Show("Card on Hold for 20 seconds.");
+                boardNotifier.Show("Your card is on Hold for 20 seconds.");
             }
         }
 

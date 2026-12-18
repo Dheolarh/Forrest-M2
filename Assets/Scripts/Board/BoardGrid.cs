@@ -79,7 +79,7 @@ namespace Forest.Board
 
             if (placements == null || placements.Count == 0)
             {
-                result.ErrorMessage = "No tiles placed.";
+                result.ErrorMessage = "Put tiles on the board first.";
                 return result;
             }
 
@@ -90,20 +90,20 @@ namespace Forest.Board
                 var p = placements[i];
                 if (p.Col < 0 || p.Col >= Size || p.Row < 0 || p.Row >= Size)
                 {
-                    result.ErrorMessage = $"Tile {p.Letter} at ({p.Col}, {p.Row}) is out of bounds.";
+                    result.ErrorMessage = $"Oops! Tile {p.Letter} at ({p.Col}, {p.Row}) is off the board.";
                     return result;
                 }
 
                 if (!IsEmpty(p.Col, p.Row))
                 {
-                    result.ErrorMessage = $"Cell ({p.Col}, {p.Row}) is already occupied.";
+                    result.ErrorMessage = $"Cell ({p.Col}, {p.Row}) is full.";
                     return result;
                 }
 
                 var coord = new BoardCoordinate(p.Col, p.Row);
                 if (!newCoords.Add(coord))
                 {
-                    result.ErrorMessage = $"Duplicate placement at ({p.Col}, {p.Row}).";
+                    result.ErrorMessage = $"Two tiles are on cell ({p.Col}, {p.Row}).";
                     return result;
                 }
             }
@@ -123,7 +123,7 @@ namespace Forest.Board
 
             if (!isHorizontal && !isVertical)
             {
-                result.ErrorMessage = "Tiles must be placed in a single straight horizontal or vertical line.";
+                result.ErrorMessage = "Put your tiles in a straight line.";
                 return result;
             }
 
@@ -177,7 +177,7 @@ namespace Forest.Board
                 {
                     if (testGrid[c, firstRow] == ' ')
                     {
-                        result.ErrorMessage = "Placement leaves gaps along the word.";
+                        result.ErrorMessage = "Your word has a gap. Fill it in!";
                         return result;
                     }
                 }
@@ -210,7 +210,7 @@ namespace Forest.Board
                 {
                     if (testGrid[firstCol, r] == ' ')
                     {
-                        result.ErrorMessage = "Placement leaves gaps along the word.";
+                        result.ErrorMessage = "Your word has a gap. Fill it in!";
                         return result;
                     }
                 }
@@ -294,7 +294,7 @@ namespace Forest.Board
 
             if (result.FormedWords.Count == 0)
             {
-                result.ErrorMessage = "A play must form at least one word of 2 or more letters.";
+                result.ErrorMessage = "Make a word with 2 or more letters.";
                 return result;
             }
 
@@ -323,7 +323,7 @@ namespace Forest.Board
                         Definition.BoardId,
                         Definition.StarterCoordinate.Col,
                         Definition.StarterCoordinate.Row);
-                    result.ErrorMessage = $"The first word on Board {Definition.BoardId} must cross its starter square ({globalStarter}).";
+                    result.ErrorMessage = $"Your first word on Board {Definition.BoardId} must use the S cell ({globalStarter}).";
                     return result;
                 }
 
@@ -350,7 +350,7 @@ namespace Forest.Board
 
                 if (!connects)
                 {
-                    result.ErrorMessage = "New tiles must connect to an existing word on the board.";
+                    result.ErrorMessage = "Your new tiles must touch a word on the board.";
                     return result;
                 }
             }
@@ -364,13 +364,13 @@ namespace Forest.Board
                 WordCardMatchKind match = dictionary.EvaluateWordForCard(word, activeCardName, isActiveCardJoker);
                 if (match == WordCardMatchKind.Invalid)
                 {
-                    result.ErrorMessage = $"'{word}' is not in the Forrest dictionary.";
+                    result.ErrorMessage = $"'{word}' is not in the Forrest dictionary. Try another word!";
                     return result;
                 }
 
                 if (match == WordCardMatchKind.TinyWord && !allowTinyWords)
                 {
-                    result.ErrorMessage = $"'{word}' is a Tiny Word (Level 3 only).";
+                    result.ErrorMessage = $"'{word}' is a Tiny Word. Use it in Level 3.";
                     return result;
                 }
 

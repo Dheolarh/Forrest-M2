@@ -79,6 +79,11 @@ namespace Forest.UI.Game
 
         private void RefreshRescueButtonVisibility()
         {
+            if (FindFirstObjectByType<LevelButtonSectionSwitcher>(FindObjectsInactive.Include) != null)
+            {
+                return;
+            }
+
             if (rescueButton == null) return;
             bool isLevel3 = MatchSession.CurrentLevel == GameLevel.Level3;
             if (rescueButton.gameObject != gameObject)
@@ -156,12 +161,12 @@ namespace Forest.UI.Game
 
             if (inShelter && _swapsInShelter >= MaxSwapsPerPhase)
             {
-                error = "Rescue limit (2 tiles) reached for the first 5 cards.";
+                error = "You rescued 2 tiles already in your first 5 cards.";
                 return false;
             }
             if (!inShelter && _swapsAfterShelter >= MaxSwapsPerPhase)
             {
-                error = "Rescue limit (2 tiles) reached for the last 3 cards.";
+                error = "You rescued 2 tiles already in your last 3 cards.";
                 return false;
             }
             return true;
@@ -334,7 +339,7 @@ namespace Forest.UI.Game
                 if (!CanUseRescue(out _))
                 {
                     CloseRescueFrame();
-                    if (boardNotifier != null) boardNotifier.Show("Rescue complete!");
+                    if (boardNotifier != null) boardNotifier.Show("Rescue done! Great job!");
                 }
                 else
                 {

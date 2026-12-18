@@ -116,7 +116,7 @@ namespace Forest.UI.Menu
 
             if (playWithFriendsButton != null)
             {
-                playWithFriendsButton.interactable = false;
+                playWithFriendsButton.enabled = false;
             }
 
             // Hook button listeners

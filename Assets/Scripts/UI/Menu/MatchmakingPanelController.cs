@@ -167,8 +167,8 @@ namespace Forest.UI.Menu
                 opponentBackgroundImage.color = _opponentSearchingColor;
             }
 
-            if (statusTitleText != null) statusTitleText.text = "Finding Opponent....";
-            if (searchingStatusText != null) searchingStatusText.text = "Searching for players..";
+            if (statusTitleText != null) statusTitleText.text = "Finding a Player...";
+            if (searchingStatusText != null) searchingStatusText.text = "Wait here! We are looking for a friend.";
 
             _isSearching = true;
             _orbitAngle = 0f;
@@ -183,10 +183,10 @@ namespace Forest.UI.Menu
             if (footerObject != null) footerObject.SetActive(false);
             if (searchIconRect != null) searchIconRect.gameObject.SetActive(false);
 
-            if (statusTitleText != null) statusTitleText.text = "Opponent Found!";
+            if (statusTitleText != null) statusTitleText.text = "Player Found!";
             if (searchingStatusText != null && aiOpponent != null)
             {
-                searchingStatusText.text = $"Matched with {aiOpponent.playerName}!";
+                searchingStatusText.text = $"You will play with {aiOpponent.playerName}!";
             }
 
             Color foundColor = PickRandomBgColor(exclude: _opponentSearchingColor);
@@ -274,8 +274,8 @@ namespace Forest.UI.Menu
 
             _foundSequence = DOTween.Sequence().SetUpdate(true);
 
-            // After 0.5s: hide Big/Small text and slide Players Y from -200 to 0
-            _foundSequence.AppendInterval(0.5f);
+            // After 1.0s: hide Big/Small text and slide Players Y from -200 to 0
+            _foundSequence.AppendInterval(1f);
             _foundSequence.AppendCallback(() =>
             {
                 if (bigTextObject != null) bigTextObject.SetActive(false);

@@ -56,6 +56,16 @@ namespace Forest.UI.Game
             }
         }
 
+        private void OnEnable()
+        {
+            if (TileRackController.Instance != null)
+            {
+                TileRackController.Instance.BagCountChanged -= HandleBagCountChanged;
+                TileRackController.Instance.BagCountChanged += HandleBagCountChanged;
+            }
+            RefreshBagCount();
+        }
+
         private void Start()
         {
             if (TileRackController.Instance != null)
@@ -116,7 +126,7 @@ namespace Forest.UI.Game
                         _suppressNextClick = true;
                         if (boardNotifier != null)
                         {
-                            boardNotifier.Show("Finish all cards before calling FORREST!");
+                            boardNotifier.Show("Play all your cards, then call FORREST!");
                         }
                     }
                     CancelForrestHold();
@@ -207,7 +217,7 @@ namespace Forest.UI.Game
             if (boardNotifier != null)
             {
                 string msg = winner != null
-                    ? $"FORREST! {winner.playerName} wins ({winner.points} pts)!"
+                    ? $"FORREST! {winner.playerName} wins with {winner.points} points!"
                     : "FORREST!";
                 boardNotifier.Show(msg);
             }
@@ -219,7 +229,7 @@ namespace Forest.UI.Game
             if (boardNotifier != null)
             {
                 string msg = winner != null
-                    ? $"Time's up! {winner.playerName} wins ({winner.points} pts)!"
+                    ? $"Time is up! {winner.playerName} wins with {winner.points} points!"
                     : "Time's up!";
                 boardNotifier.Show(msg);
             }
@@ -366,8 +376,8 @@ namespace Forest.UI.Game
                 if (boardNotifier != null && score != null)
                 {
                     string summary = score.ScoredWords.Count > 0
-                        ? $"Played {score.ScoredWords[0]} (+{score.TotalScore})"
-                        : $"+{score.TotalScore} coins";
+                        ? $"Yay! You played {score.ScoredWords[0]} (+{score.TotalScore})"
+                        : $"+{score.TotalScore} coins!";
                     boardNotifier.Show(summary);
                 }
 

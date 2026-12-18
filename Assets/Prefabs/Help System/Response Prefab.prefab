@@ -600,6 +600,7 @@ GameObject:
   - component: {fileID: 129220754633089856}
   - component: {fileID: 7611575350498497527}
   - component: {fileID: -2361486292339840986}
+  - component: {fileID: -6998535802541410842}
   m_Layer: 5
   m_Name: Response Prefab
   m_TagString: Untagged
@@ -748,6 +749,24 @@ CanvasGroup:
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
+--- !u!114 &-6998535802541410842
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4054279236811258644}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9343ca249b576474eb99e3d1533422f9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Forest.UI.Game.HelpNotificationItemView
+  avatarImage: {fileID: 6537640270934438914}
+  avatarBgImage: {fileID: 7050955159499777034}
+  messageText: {fileID: 5026790187799315611}
+  acceptButton: {fileID: 0}
+  rejectButton: {fileID: 0}
+  dismissButton: {fileID: 7879477227914520849}
 --- !u!1 &4173953916115386845
 GameObject:
   m_ObjectHideFlags: 0

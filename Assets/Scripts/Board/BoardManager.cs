@@ -553,7 +553,7 @@ namespace Forest.Board
             bool isVisitorHelp = IsVisitorHelpActive;
             if (activeBoardId != playerBoardId && !isVisitorHelp)
             {
-                NotifyInvalidAction("You can only play on your own board.");
+                NotifyInvalidAction("Oops! Play on your own board.");
                 return false;
             }
 
@@ -564,7 +564,7 @@ namespace Forest.Board
 
             if (!grid.IsEmpty(col, row))
             {
-                NotifyInvalidAction("That cell is already occupied.");
+                NotifyInvalidAction("That cell is full.");
                 return false;
             }
 
@@ -572,7 +572,7 @@ namespace Forest.Board
             {
                 if (_stagedEntries[i].Col == col && _stagedEntries[i].Row == row)
                 {
-                    NotifyInvalidAction("A tile is already placed on this cell.");
+                    NotifyInvalidAction("You put a tile here already.");
                     return false;
                 }
             }
@@ -582,7 +582,7 @@ namespace Forest.Board
                 BoardCoordinate starter = grid.Definition.StarterCoordinate;
                 if (col != starter.Col || row != starter.Row)
                 {
-                    NotifyInvalidAction("First word must start on the Starter cell (S).");
+                    NotifyInvalidAction("Start your first word on the S cell.");
                     return false;
                 }
             }
@@ -591,7 +591,7 @@ namespace Forest.Board
             {
                 if (_hasStagedVisitorTile)
                 {
-                    NotifyInvalidAction("You can only place 1 help tile. Tap it to remove first.");
+                    NotifyInvalidAction("You can only put 1 tile. Tap it to take it back first.");
                     return false;
                 }
 
@@ -671,7 +671,7 @@ namespace Forest.Board
 
             if (!grid.IsEmpty(toCol, toRow))
             {
-                NotifyInvalidAction("That cell is already occupied.");
+                NotifyInvalidAction("That cell is full.");
                 return false;
             }
 
@@ -680,7 +680,7 @@ namespace Forest.Board
             {
                 if (_stagedEntries[i].Col == toCol && _stagedEntries[i].Row == toRow)
                 {
-                    NotifyInvalidAction("A tile is already placed on this cell.");
+                    NotifyInvalidAction("You put a tile here already.");
                     return false;
                 }
                 if (_stagedEntries[i].Col == fromCol && _stagedEntries[i].Row == fromRow)
@@ -696,7 +696,7 @@ namespace Forest.Board
                 BoardCoordinate starter = grid.Definition.StarterCoordinate;
                 if (toCol != starter.Col || toRow != starter.Row)
                 {
-                    NotifyInvalidAction("First word must start on the Starter cell (S).");
+                    NotifyInvalidAction("Start your first word on the S cell.");
                     return false;
                 }
             }
@@ -924,7 +924,7 @@ namespace Forest.Board
 
             if (_stagedEntries.Count == 0)
             {
-                error = "No staged tiles to submit.";
+                error = "Put tiles on the board first. Then tap Play Word.";
                 return false;
             }
 
@@ -963,7 +963,7 @@ namespace Forest.Board
             if (_stagedEntries.Count == 0)
             {
                 score = null;
-                error = "No staged tiles to submit.";
+                error = "Put tiles on the board first. Then tap Play Word.";
                 return false;
             }
 

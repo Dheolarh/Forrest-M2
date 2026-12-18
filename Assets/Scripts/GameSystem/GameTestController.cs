@@ -1,4 +1,3 @@
-using Forest.GameSystem.Cards;
 using Forest.UI.Game;
 using UnityEngine;
 
@@ -7,21 +6,22 @@ namespace Forest.GameSystem
     [DisallowMultipleComponent]
     public sealed class GameTestController : MonoBehaviour
     {
-        [Header("Level Switching (Play Mode)")]
+        [Header("=== LEVEL 1 (BASIC) ===")]
         [SerializeField] private bool switchToLevel1;
-        [SerializeField] private bool switchToLevel2;
-        [SerializeField] private bool switchToLevel3;
-
-        [Header("Player Coins & Cards")]
-        [SerializeField] private bool give20Coins;
         [SerializeField] private bool finishActiveCard;
+
+        [Header("=== LEVEL 2: BEFORE SEED VISIT (SHELTER - 5 CARDS) ===")]
+        [SerializeField] private bool switchToLevel2;
+        [SerializeField] private bool bypassShelterForHelp;
         [SerializeField] private bool exitShelterDealLast3;
 
-        [Header("Level 2+ Seed Visit Testing")]
+        [Header("=== LEVEL 2: SEED VISIT & AFTER (LAST 3 CARDS) ===")]
         [SerializeField] private bool triggerAISeedVisit;
-        [SerializeField] private bool bypassShelterForHelp;
+        [SerializeField] private bool aiExitShelterDealLast3;
 
-        [Header("Level 3 Testing")]
+        [Header("=== LEVEL 3 (FORREST: HOLD / BUY / DISCARD / JOKER) ===")]
+        [SerializeField] private bool switchToLevel3;
+        [SerializeField] private bool give20Coins;
         [SerializeField] private bool drawJokerCard;
         [SerializeField] private bool resetHoldBuyDiscardLimits;
 
@@ -34,41 +34,17 @@ namespace Forest.GameSystem
                 switchToLevel1 = false;
                 ApplyLevel(GameLevel.Level1);
             }
-            if (switchToLevel2)
-            {
-                switchToLevel2 = false;
-                ApplyLevel(GameLevel.Level2);
-            }
-            if (switchToLevel3)
-            {
-                switchToLevel3 = false;
-                ApplyLevel(GameLevel.Level3);
-            }
-
-            if (give20Coins)
-            {
-                give20Coins = false;
-                GiveCoins(20);
-            }
-
             if (finishActiveCard)
             {
                 finishActiveCard = false;
                 FinishLocalCard();
             }
 
-            if (exitShelterDealLast3)
+            if (switchToLevel2)
             {
-                exitShelterDealLast3 = false;
-                ExitShelter();
+                switchToLevel2 = false;
+                ApplyLevel(GameLevel.Level2);
             }
-
-            if (triggerAISeedVisit)
-            {
-                triggerAISeedVisit = false;
-                TriggerAISeedVisit();
-            }
-
             if (bypassShelterForHelp != _lastBypassShelter)
             {
                 _lastBypassShelter = bypassShelterForHelp;
@@ -78,7 +54,32 @@ namespace Forest.GameSystem
                     helping.SetBypassShelter(bypassShelterForHelp);
                 }
             }
+            if (exitShelterDealLast3)
+            {
+                exitShelterDealLast3 = false;
+                ExitShelter();
+            }
+            if (triggerAISeedVisit)
+            {
+                triggerAISeedVisit = false;
+                TriggerAISeedVisit();
+            }
+            if (aiExitShelterDealLast3)
+            {
+                aiExitShelterDealLast3 = false;
+                ExitAIShelter();
+            }
 
+            if (switchToLevel3)
+            {
+                switchToLevel3 = false;
+                ApplyLevel(GameLevel.Level3);
+            }
+            if (give20Coins)
+            {
+                give20Coins = false;
+                GiveCoins(20);
+            }
             if (drawJokerCard)
             {
                 drawJokerCard = false;
@@ -87,7 +88,6 @@ namespace Forest.GameSystem
                     GameManager.Instance.GiveLocalJokerForTest();
                 }
             }
-
             if (resetHoldBuyDiscardLimits)
             {
                 resetHoldBuyDiscardLimits = false;
@@ -147,6 +147,21 @@ namespace Forest.GameSystem
             MatchPlayerInfo local = MatchSession.GetLocalPlayer();
             int boardIndex = local != null ? local.boardIndex : 0;
             GameManager.Instance.ForceExitShelterForTest(boardIndex);
+        }
+
+        private void ExitAIShelter()
+        {
+            if (GameManager.Instance == null) return;
+            var players = MatchSession.Players;
+            if (players == null) return;
+
+            for (int i = 0; i < players.Count; i++)
+            {
+                if (players[i] != null && players[i].isAI)
+                {
+                    GameManager.Instance.ForceExitShelterForTest(players[i].boardIndex);
+                }
+            }
         }
 
         private void TriggerAISeedVisit()

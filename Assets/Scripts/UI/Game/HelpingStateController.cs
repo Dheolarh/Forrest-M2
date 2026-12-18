@@ -28,6 +28,7 @@ namespace Forest.UI.Game
         [SerializeField] private float animDuration = 0.2f;
         [SerializeField] private float startHelpTimeoutSeconds = 10f;
 
+        private readonly System.Collections.Generic.List<Button> _boundHelpButtons = new System.Collections.Generic.List<Button>(3);
         private CanvasGroup _frameCanvasGroup;
         private Sequence _animSequence;
         private Tween _startHelpTimeoutTween;
@@ -42,6 +43,7 @@ namespace Forest.UI.Game
         public void SetBypassShelter(bool bypass)
         {
             testBypassShelter = bypass;
+            RefreshHelpButtonInteractable();
         }
 
         private void Awake()
@@ -56,18 +58,65 @@ namespace Forest.UI.Game
 
         private void OnEnable()
         {
+            MatchSession.OnLevelChanged += HandleLevelChanged;
+            if (GameManager.Instance != null)
+            {
+                GameManager.Instance.OnLocalHandChanged += RefreshHelpButtonInteractable;
+                GameManager.Instance.OnSecondCardBatchDealt += HandleSecondBatchDealt;
+            }
             if (BoardManager.Instance != null)
             {
                 BoardManager.Instance.VisitorHelpTilePlaced -= HandleVisitorTilePlaced;
                 BoardManager.Instance.VisitorHelpTilePlaced += HandleVisitorTilePlaced;
             }
+            RefreshHelpButtonInteractable();
+        }
+
+        private void Start()
+        {
+            RefreshHelpButtonInteractable();
         }
 
         private void OnDisable()
         {
+            MatchSession.OnLevelChanged -= HandleLevelChanged;
+            if (GameManager.Instance != null)
+            {
+                GameManager.Instance.OnLocalHandChanged -= RefreshHelpButtonInteractable;
+                GameManager.Instance.OnSecondCardBatchDealt -= HandleSecondBatchDealt;
+            }
             if (BoardManager.Instance != null)
             {
                 BoardManager.Instance.VisitorHelpTilePlaced -= HandleVisitorTilePlaced;
+            }
+        }
+
+        private void HandleLevelChanged(GameLevel level)
+        {
+            RefreshHelpButtonInteractable();
+        }
+
+        private void HandleSecondBatchDealt(int boardIndex)
+        {
+            RefreshHelpButtonInteractable();
+        }
+
+        private void RefreshHelpButtonInteractable()
+        {
+            bool canHelp = true;
+            if (MatchSession.CurrentLevel != GameLevel.Level1 && !testBypassShelter && GameManager.Instance != null)
+            {
+                MatchPlayerInfo local = MatchSession.GetLocalPlayer();
+                int localIdx = local != null ? local.boardIndex : 0;
+                canHelp = !GameManager.Instance.IsPlayerInShelter(localIdx);
+            }
+
+            for (int i = 0; i < _boundHelpButtons.Count; i++)
+            {
+                if (_boundHelpButtons[i] != null)
+                {
+                    _boundHelpButtons[i].interactable = canHelp;
+                }
             }
         }
 
@@ -75,7 +124,10 @@ namespace Forest.UI.Game
         {
             _animSequence?.Kill();
             _startHelpTimeoutTween?.Kill();
-            if (helpButton != null) helpButton.onClick.RemoveListener(HandleHelpButtonClicked);
+            for (int i = 0; i < _boundHelpButtons.Count; i++)
+            {
+                if (_boundHelpButtons[i] != null) _boundHelpButtons[i].onClick.RemoveListener(HandleHelpButtonClicked);
+            }
             if (helpNowButton != null) helpNowButton.onClick.RemoveListener(StartHelpingNow);
             if (endHelpButton != null) endHelpButton.onClick.RemoveListener(EndHelpingSession);
             if (continueSwapButton != null) continueSwapButton.onClick.RemoveListener(HandleContinueSwapClicked);
@@ -90,7 +142,7 @@ namespace Forest.UI.Game
             {
                 if (boardNotifier != null)
                 {
-                    boardNotifier.Show($"Max {maxSeedVisits} Seed Visits reached.");
+                    boardNotifier.Show($"You used all {maxSeedVisits} Seed Visits!");
                 }
                 return;
             }
@@ -102,7 +154,7 @@ namespace Forest.UI.Game
             {
                 if (boardNotifier != null)
                 {
-                    boardNotifier.Show($"{aiHost.playerName} is still in The Shelter (first 5 cards).");
+                    boardNotifier.Show($"{aiHost.playerName} is still in The Shelter (first 5 cards). Help later!");
                 }
                 return;
             }
@@ -111,9 +163,9 @@ namespace Forest.UI.Game
             if (stuckHelpController != null)
             {
                 string msg = accepted
-                    ? $"<color=#2ECC71>{aiHost.playerName} accepted your help</color>"
-                    : $"<color=#E74C3C>{aiHost.playerName} rejected your help</color>";
-                stuckHelpController.ShowNotificationResponse(aiHost.avatar, msg);
+                    ? $"<color=#2ECC71>{aiHost.playerName} said yes to your help!</color>"
+                    : $"<color=#E74C3C>{aiHost.playerName} said no to your help.</color>";
+                stuckHelpController.ShowNotificationResponse(aiHost.avatar, msg, aiHost.avatarBgColor);
             }
 
             if (!accepted) return;
@@ -135,9 +187,9 @@ namespace Forest.UI.Game
             _isHelpingActive = true;
             _tileGivenThisVisit = false;
 
-            if (helpNowButton != null) helpNowButton.gameObject.SetActive(false);
-            if (endHelpButton != null) endHelpButton.gameObject.SetActive(true);
-            if (continueSwapButton != null) continueSwapButton.gameObject.SetActive(false);
+            SetButtonActive(helpNowButton, false);
+            SetButtonActive(endHelpButton, true);
+            SetButtonActive(continueSwapButton, false);
 
             if (BoardManager.Instance != null)
             {
@@ -151,7 +203,7 @@ namespace Forest.UI.Game
 
             if (boardNotifier != null)
             {
-                boardNotifier.Show("Place 1 tile on any board to help!");
+                boardNotifier.Show("Put 1 tile on any board to help!");
             }
         }
 
@@ -175,7 +227,7 @@ namespace Forest.UI.Game
 
             if (boardNotifier != null)
             {
-                boardNotifier.Show("Tap the tile to swap it, or press End Help.");
+                boardNotifier.Show("Tap the tile to change it, or tap Done Helping.");
             }
         }
 
@@ -229,9 +281,9 @@ namespace Forest.UI.Game
             if (helpingStateFrame == null) return;
 
             helpingStateFrame.SetActive(true);
-            if (helpNowButton != null) helpNowButton.gameObject.SetActive(true);
-            if (endHelpButton != null) endHelpButton.gameObject.SetActive(false);
-            if (continueSwapButton != null) continueSwapButton.gameObject.SetActive(false);
+            SetButtonActive(helpNowButton, true);
+            SetButtonActive(endHelpButton, false);
+            SetButtonActive(continueSwapButton, false);
 
             if (_frameCanvasGroup == null && !helpingStateFrame.TryGetComponent(out _frameCanvasGroup))
             {
@@ -294,11 +346,27 @@ namespace Forest.UI.Game
 
         private void BindListeners()
         {
+            _boundHelpButtons.Clear();
             if (helpButton != null)
             {
                 helpButton.onClick.RemoveListener(HandleHelpButtonClicked);
                 helpButton.onClick.AddListener(HandleHelpButtonClicked);
+                _boundHelpButtons.Add(helpButton);
             }
+
+            Transform[] all = FindObjectsByType<Transform>(FindObjectsInactive.Include, FindObjectsSortMode.None);
+            for (int i = 0; i < all.Length; i++)
+            {
+                if (all[i].name != "Help") continue;
+                Button btn = all[i].GetComponentInChildren<Button>(true);
+                if (btn != null && !_boundHelpButtons.Contains(btn))
+                {
+                    btn.onClick.RemoveListener(HandleHelpButtonClicked);
+                    btn.onClick.AddListener(HandleHelpButtonClicked);
+                    _boundHelpButtons.Add(btn);
+                }
+            }
+
             if (helpNowButton != null)
             {
                 helpNowButton.onClick.RemoveListener(StartHelpingNow);
@@ -332,7 +400,8 @@ namespace Forest.UI.Game
             {
                 if (helpNowButton == null)
                 {
-                    Transform t = FindDescendant(helpingStateFrame.transform, "Help Now");
+                    Transform t = FindDescendant(helpingStateFrame.transform, "Start Help")
+                        ?? FindDescendant(helpingStateFrame.transform, "Help Now");
                     if (t != null) helpNowButton = t.GetComponentInChildren<Button>(true);
                 }
                 if (endHelpButton == null)
@@ -349,6 +418,16 @@ namespace Forest.UI.Game
             if (boardSwitcher == null) boardSwitcher = FindFirstObjectByType<BoardSwitcher>(FindObjectsInactive.Include);
             if (boardNotifier == null) boardNotifier = FindFirstObjectByType<BoardNotifier>(FindObjectsInactive.Include);
             if (stuckHelpController == null) stuckHelpController = FindFirstObjectByType<StuckHelpController>(FindObjectsInactive.Include);
+        }
+
+        private static void SetButtonActive(Button btn, bool active)
+        {
+            if (btn == null) return;
+            if (btn.name == "btn" && btn.transform.parent != null)
+            {
+                btn.transform.parent.gameObject.SetActive(active);
+            }
+            btn.gameObject.SetActive(active);
         }
 
         private static Transform FindSceneObjectByName(string objectName)

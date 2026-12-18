@@ -272,7 +272,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: I need help
+  m_text: Can I help you?
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 5302535af1044152a457ed104f1f4b91, type: 2}
   m_sharedMaterial: {fileID: 2164040, guid: 5302535af1044152a457ed104f1f4b91, type: 2}
@@ -1425,6 +1425,7 @@ GameObject:
   - component: {fileID: 183980637963959112}
   - component: {fileID: 5822932306467605648}
   - component: {fileID: 5865032109883885351}
+  - component: {fileID: -4479318514901994446}
   m_Layer: 5
   m_Name: Request Prefab
   m_TagString: Untagged
@@ -1574,6 +1575,24 @@ CanvasGroup:
   m_Interactable: 1
   m_BlocksRaycasts: 1
   m_IgnoreParentGroups: 0
+--- !u!114 &-4479318514901994446
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7447169040378933414}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9343ca249b576474eb99e3d1533422f9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Forest.UI.Game.HelpNotificationItemView
+  avatarImage: {fileID: 8875205762818590194}
+  avatarBgImage: {fileID: 235811904551495503}
+  messageText: {fileID: 6867815183375187499}
+  acceptButton: {fileID: 7839754552114773925}
+  rejectButton: {fileID: 644168799895080170}
+  dismissButton: {fileID: -6718013775641898853}
 --- !u!1 &7626128880761018468
 GameObject:
   m_ObjectHideFlags: 0

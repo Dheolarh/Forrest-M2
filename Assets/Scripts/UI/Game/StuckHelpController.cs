@@ -35,12 +35,14 @@ namespace Forest.UI.Game
         private readonly List<char> _aiTilesBuffer = new List<char>(TileRackController.MaxRackTiles);
         private readonly List<GameObject> _spawnedResponses = new List<GameObject>(8);
 
+        private readonly List<Button> _boundStuckButtons = new List<Button>(3);
         private CanvasGroup _frameCanvasGroup;
         private Sequence _popSequence;
         private bool _templatesHidden;
         private bool _isClosing;
         private bool _isRequestPending;
         private int _seedVisitsUsed;
+        private static int _lastStuckHandledFrame = -1;
         private float _lastPlayerPlayTime;
 
         private void Awake()
@@ -116,7 +118,10 @@ namespace Forest.UI.Game
         private void OnDestroy()
         {
             _popSequence?.Kill();
-            if (stuckButton != null) stuckButton.onClick.RemoveListener(HandleStuckClicked);
+            for (int i = 0; i < _boundStuckButtons.Count; i++)
+            {
+                if (_boundStuckButtons[i] != null) _boundStuckButtons[i].onClick.RemoveListener(HandleStuckClicked);
+            }
         }
 
         private void HandleLevelChanged(GameLevel level)
@@ -126,17 +131,15 @@ namespace Forest.UI.Game
 
         private void RefreshButtonVisibility()
         {
-            bool isLevel1 = MatchSession.CurrentLevel == GameLevel.Level1;
-            if (stuckButton != null)
+            if (FindFirstObjectByType<LevelButtonSectionSwitcher>(FindObjectsInactive.Include) != null)
             {
-                if (stuckButton.gameObject == gameObject)
-                {
-                    Debug.LogWarning("[StuckHelpController] Move StuckHelpController onto 'Button Section' or 'GameManager' so it stays active in Level 2+.");
-                }
-                else
-                {
-                    stuckButton.gameObject.SetActive(isLevel1);
-                }
+                return;
+            }
+
+            bool isLevel1 = MatchSession.CurrentLevel == GameLevel.Level1;
+            if (stuckButton != null && stuckButton.gameObject != gameObject)
+            {
+                stuckButton.gameObject.SetActive(true);
             }
             if (helpButton != null && helpButton.gameObject != gameObject)
             {
@@ -186,26 +189,29 @@ namespace Forest.UI.Game
             instance.SetActive(true);
             _spawnedResponses.Add(instance);
 
-            Transform avatarTransform = FindDescendant(instance.transform, "Avatar");
-            if (avatarTransform != null && avatarTransform.TryGetComponent<Image>(out Image avatarImg))
-            {
-                if (aiOpponent.avatar != null)
-                {
-                    avatarImg.sprite = aiOpponent.avatar;
-                }
-            }
+            Button acceptBtn;
+            Button rejectBtn;
 
-            TMP_Text messageText = instance.GetComponentInChildren<TMP_Text>(true);
-            if (messageText != null)
+            if (instance.TryGetComponent<HelpNotificationItemView>(out var itemView))
             {
-                messageText.text = "Can I help?";
+                itemView.Bind(aiOpponent.avatar, aiOpponent.avatarBgColor, "Can I help you?");
+                acceptBtn = itemView.AcceptButton ?? ResolveChildButton(instance.transform, "Accept");
+                rejectBtn = itemView.RejectButton ?? ResolveChildButton(instance.transform, "Reject");
+            }
+            else
+            {
+                ApplyAvatarVisuals(instance.transform, aiOpponent.avatar, aiOpponent.avatarBgColor);
+                TMP_Text messageText = instance.GetComponentInChildren<TMP_Text>(true);
+                if (messageText != null)
+                {
+                    messageText.text = "Can I help you?";
+                }
+                acceptBtn = ResolveChildButton(instance.transform, "Accept");
+                rejectBtn = ResolveChildButton(instance.transform, "Reject");
             }
 
             instance.TryGetComponent(out CanvasGroup itemGroup);
             if (itemGroup == null) itemGroup = instance.AddComponent<CanvasGroup>();
-
-            Button acceptBtn = ResolveChildButton(instance.transform, "Accept");
-            Button rejectBtn = ResolveChildButton(instance.transform, "Reject");
 
             bool handled = false;
 
@@ -262,14 +268,17 @@ namespace Forest.UI.Game
             return btn;
         }
 
-        public void ShowNotificationResponse(Sprite avatarSprite, string message)
+        public void ShowNotificationResponse(Sprite avatarSprite, string message, Color? avatarBgColor = null)
         {
             OpenNotificationsFrame();
-            SpawnResponseItem(avatarSprite, message);
+            SpawnResponseItem(avatarSprite, message, avatarBgColor ?? Color.white);
         }
 
         private void HandleStuckClicked()
         {
+            if (_lastStuckHandledFrame == Time.frameCount) return;
+            _lastStuckHandledFrame = Time.frameCount;
+
             OpenNotificationsFrame();
             RunAIStuckHelp();
         }
@@ -280,14 +289,14 @@ namespace Forest.UI.Game
             TileRackController rack = TileRackController.Instance;
             if (boardManager == null || rack == null)
             {
-                SpawnResponseItem(null, "Sorry, I can't help right now.");
+                SpawnResponseItem(null, "Sorry, I have no hint right now.", Color.white);
                 return;
             }
 
             MatchPlayerInfo aiOpponent = FindFirstAIOpponent();
             if (aiOpponent == null)
             {
-                SpawnResponseItem(null, "Sorry, I can't help right now.");
+                SpawnResponseItem(null, "Sorry, I have no hint right now.", Color.white);
                 return;
             }
 
@@ -322,7 +331,7 @@ namespace Forest.UI.Game
                 }
             }
 
-            SpawnResponseItem(aiOpponent.avatar, result.Message);
+            SpawnResponseItem(aiOpponent.avatar, result.Message, aiOpponent.avatarBgColor);
         }
 
         private MatchPlayerInfo FindFirstAIOpponent()
@@ -340,7 +349,7 @@ namespace Forest.UI.Game
             return null;
         }
 
-        private void SpawnResponseItem(Sprite avatarSprite, string message)
+        private void SpawnResponseItem(Sprite avatarSprite, string message, Color avatarBgColor)
         {
             if (helpNotificationsContent == null || responsePrefab == null)
             {
@@ -351,28 +360,63 @@ namespace Forest.UI.Game
             instance.SetActive(true);
             _spawnedResponses.Add(instance);
 
-            Transform avatarTransform = FindDescendant(instance.transform, "Avatar");
-            if (avatarTransform != null && avatarTransform.TryGetComponent<Image>(out Image avatarImg))
+            Button customDismissBtn = null;
+            if (instance.TryGetComponent<HelpNotificationItemView>(out var itemView))
             {
-                if (avatarSprite != null)
+                itemView.Bind(avatarSprite, avatarBgColor, message);
+                customDismissBtn = itemView.DismissButton;
+            }
+            else
+            {
+                ApplyAvatarVisuals(instance.transform, avatarSprite, avatarBgColor);
+                TMP_Text messageText = instance.GetComponentInChildren<TMP_Text>(true);
+                if (messageText != null)
                 {
-                    avatarImg.sprite = avatarSprite;
+                    messageText.text = message;
                 }
             }
 
-            TMP_Text messageText = instance.GetComponentInChildren<TMP_Text>(true);
-            if (messageText != null)
-            {
-                messageText.text = message;
-            }
-
-            BindItemDismissButton(instance);
+            BindItemDismissButton(instance, customDismissBtn);
             LayoutRebuilder.ForceRebuildLayoutImmediate(helpNotificationsContent);
         }
 
-        private void BindItemDismissButton(GameObject item)
+        private static void ApplyAvatarVisuals(Transform root, Sprite avatarSprite, Color bgColor)
         {
-            Button itemButton = item.GetComponentInChildren<Button>(true);
+            Image avatarImg = FindAvatarImage(root);
+            if (avatarImg != null && avatarSprite != null)
+            {
+                avatarImg.sprite = avatarSprite;
+            }
+
+            Transform bgTarget = FindDescendant(root, "Avatar Container") ?? FindDescendant(root, "Avatar Frame");
+            if (bgTarget != null && bgTarget.TryGetComponent<Image>(out Image bgImg))
+            {
+                bgImg.color = bgColor;
+            }
+            else if (avatarImg != null && avatarImg.transform.parent != null
+                && avatarImg.transform.parent.TryGetComponent<Image>(out Image parentImg))
+            {
+                parentImg.color = bgColor;
+            }
+        }
+
+        private static Image FindAvatarImage(Transform root)
+        {
+            if (root == null) return null;
+            Image[] images = root.GetComponentsInChildren<Image>(true);
+            for (int i = 0; i < images.Length; i++)
+            {
+                if (images[i].name == "Avatar")
+                {
+                    return images[i];
+                }
+            }
+            return null;
+        }
+
+        private void BindItemDismissButton(GameObject item, Button preferredButton = null)
+        {
+            Button itemButton = preferredButton != null ? preferredButton : item.GetComponentInChildren<Button>(true);
             if (itemButton == null)
             {
                 itemButton = item.AddComponent<Button>();
@@ -520,16 +564,18 @@ namespace Forest.UI.Game
 
         private void BindListeners()
         {
+            _boundStuckButtons.Clear();
             if (stuckButton != null)
             {
                 stuckButton.onClick.RemoveListener(HandleStuckClicked);
                 stuckButton.onClick.AddListener(HandleStuckClicked);
+                _boundStuckButtons.Add(stuckButton);
             }
         }
 
         private void ResolveReferences()
         {
-            if (stuckButton == null)
+            if (stuckButton == null && !TryGetComponent(out stuckButton))
             {
                 Transform t = FindSceneObjectByName("Stuck");
                 if (t != null) t.TryGetComponent(out stuckButton);

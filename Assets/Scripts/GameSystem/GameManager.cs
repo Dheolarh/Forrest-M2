@@ -55,11 +55,17 @@ namespace Forest.GameSystem
         private float _lastDiscardTime = -999f;
         private int _buysInShelter;
         private int _buysAfterShelter;
+        private int _discardsInShelter;
+        private int _discardsAfterShelter;
 
         public bool IsActiveCardHeld => _isActiveCardHeld;
         public float HoldRemainingSeconds => _holdRemainingSeconds;
         public bool IsJokerTimerActive => _isJokerTimerActive;
         public float JokerRemainingSeconds => _jokerRemainingSeconds;
+        public bool HasPendingDiscardSlot => MatchSession.CurrentLevel == GameLevel.Level3 &&
+            ((MatchSession.GetLocalPlayer() is MatchPlayerInfo lp && IsPlayerInShelter(lp.boardIndex))
+                ? (_buysInShelter < 1 && _buysInShelter < _discardsInShelter)
+                : (_buysAfterShelter < 1 && _buysAfterShelter < _discardsAfterShelter));
 
         private void Awake()
         {
@@ -256,6 +262,8 @@ namespace Forest.GameSystem
             {
                 _isJokerTimerActive = false;
                 _jokerRemainingSeconds = 0f;
+                _lastActionWasDiscard = false;
+                _lastActionWasHold = false;
                 OnLocalHandChanged?.Invoke();
                 NotifyActiveCardChanged(hand.ActiveCard);
             }
@@ -327,6 +335,8 @@ namespace Forest.GameSystem
             {
                 _isJokerTimerActive = false;
                 _jokerRemainingSeconds = 0f;
+                _lastActionWasDiscard = false;
+                _lastActionWasHold = false;
                 OnLocalHandChanged?.Invoke();
                 NotifyActiveCardChanged(hand.ActiveCard);
             }
@@ -345,13 +355,13 @@ namespace Forest.GameSystem
             error = string.Empty;
             if (MatchSession.CurrentLevel != GameLevel.Level3)
             {
-                error = "Hold is only available in Level 3.";
+                error = "Hold is for Level 3 only.";
                 return false;
             }
 
             if (_isActiveCardHeld)
             {
-                error = $"Card is already on Hold ({Mathf.CeilToInt(_holdRemainingSeconds)}s left).";
+                error = $"This card is on Hold ({Mathf.CeilToInt(_holdRemainingSeconds)}s left).";
                 return false;
             }
 
@@ -359,19 +369,19 @@ namespace Forest.GameSystem
             PictureCardDefinition active = hand != null ? hand.ActiveCard : null;
             if (active == null)
             {
-                error = "No active card to Hold.";
+                error = "You have no card to Hold.";
                 return false;
             }
 
             if (active.isJoker)
             {
-                error = "The Joker cannot be put on Hold.";
+                error = "The Joker can't be put on Hold.";
                 return false;
             }
 
             if (string.Equals(_lastHeldCardName, active.cardName, StringComparison.OrdinalIgnoreCase))
             {
-                error = "Cannot Hold the same card twice in a row.";
+                error = "You can't Hold the same card twice in a row.";
                 return false;
             }
 
@@ -391,20 +401,19 @@ namespace Forest.GameSystem
             error = string.Empty;
             if (MatchSession.CurrentLevel != GameLevel.Level3)
             {
-                error = "Discard is only available in Level 3.";
+                error = "Discard is for Level 3 only.";
                 return false;
             }
 
             if (_isActiveCardHeld)
             {
-                error = "Cannot Discard while card is on Hold.";
+                error = "You can't Discard a card on Hold.";
                 return false;
             }
 
-            if (_lastActionWasDiscard && (Time.unscaledTime - _lastDiscardTime) < DiscardCooldownSeconds)
+            if (_lastActionWasDiscard)
             {
-                int wait = Mathf.CeilToInt(DiscardCooldownSeconds - (Time.unscaledTime - _lastDiscardTime));
-                error = $"Play a word or wait {wait}s before discarding again.";
+                error = "You can't Discard twice in a row. Play a word first!";
                 return false;
             }
 
@@ -412,17 +421,17 @@ namespace Forest.GameSystem
             PictureCardDefinition active = hand != null ? hand.ActiveCard : null;
             if (active == null)
             {
-                error = "No active card to Discard.";
+                error = "You have no card to Discard.";
                 return false;
             }
 
             if (active.isJoker)
             {
-                error = "The Joker cannot be Discarded.";
+                error = "The Joker can't be discarded.";
                 return false;
             }
 
-            if (!hand.FinishActiveCard(out PictureCardDefinition discarded))
+            if (!hand.RemoveCardAt(hand.SelectedIndex, out PictureCardDefinition discarded))
             {
                 error = "Could not discard active card.";
                 return false;
@@ -432,6 +441,25 @@ namespace Forest.GameSystem
             _lastActionWasDiscard = true;
             _lastActionWasHold = false;
             _lastDiscardTime = Time.unscaledTime;
+
+            MatchPlayerInfo local = MatchSession.GetLocalPlayer();
+            bool inShelter = local != null && IsPlayerInShelter(local.boardIndex);
+            bool hasBuyRemaining = inShelter ? (_buysInShelter < 1) : (_buysAfterShelter < 1);
+
+            if (hasBuyRemaining)
+            {
+                if (inShelter) _discardsInShelter++;
+                else _discardsAfterShelter++;
+            }
+            else if (cardDeck != null)
+            {
+                PictureCardDefinition replacement = cardDeck.DrawSingle(preferEasyFirst: false);
+                if (replacement != null)
+                {
+                    hand.AddCard(replacement);
+                    hand.MoveToFront(hand.Cards.Count - 1);
+                }
+            }
 
             OnLocalHandChanged?.Invoke();
             OnActiveCardChanged?.Invoke(hand.ActiveCard);
@@ -443,19 +471,19 @@ namespace Forest.GameSystem
             error = string.Empty;
             if (MatchSession.CurrentLevel != GameLevel.Level3)
             {
-                error = "Buy is only available in Level 3.";
+                error = "Buy is for Level 3 only.";
                 return false;
             }
 
             if (cardToBuy == null)
             {
-                error = "Select a card to buy.";
+                error = "Pick a card to buy first.";
                 return false;
             }
 
             if (_isActiveCardHeld || _lastActionWasHold)
             {
-                error = "Cannot Buy right after a Hold.";
+                error = "You can't Buy right after a Hold.";
                 return false;
             }
 
@@ -469,26 +497,36 @@ namespace Forest.GameSystem
             PlayerCardHand hand = GetPlayerHand(local.boardIndex);
             if (hand == null || (hand.Cards.Count + hand.UsedCards.Count) >= 8)
             {
-                error = "No empty card slot available.";
+                error = "Your card spots are full.";
                 return false;
             }
 
             bool inShelter = IsPlayerInShelter(local.boardIndex);
+            if (inShelter && _buysInShelter >= _discardsInShelter)
+            {
+                error = "Discard a card first. Then buy a new one.";
+                return false;
+            }
+            if (!inShelter && _buysAfterShelter >= _discardsAfterShelter)
+            {
+                error = "Discard a card first. Then buy a new one.";
+                return false;
+            }
             if (inShelter && _buysInShelter >= 1)
             {
-                error = "Only 1 Buy allowed in the first 5 cards.";
+                error = "You can only Buy 1 card in your first 5 cards.";
                 return false;
             }
 
             if (!inShelter && _buysAfterShelter >= 1)
             {
-                error = "Only 1 Buy allowed in the last 3 cards.";
+                error = "You can only Buy 1 card in your last 3 cards.";
                 return false;
             }
 
             if (local.points < cardToBuy.pointValue)
             {
-                error = $"Need {cardToBuy.pointValue} coins to buy {cardToBuy.cardName}.";
+                error = $"You need {cardToBuy.pointValue} coins to buy {cardToBuy.cardName}.";
                 return false;
             }
 
@@ -504,7 +542,7 @@ namespace Forest.GameSystem
 
             if (cardDeck == null || !cardDeck.TryTakeSpecificCard(cardToBuy))
             {
-                error = "That card is no longer available.";
+                error = "Oh no! Someone took that card.";
                 return false;
             }
 
@@ -513,6 +551,7 @@ namespace Forest.GameSystem
 
             AddPlayerPoints(local.boardIndex, -cardToBuy.pointValue);
             hand.AddCard(cardToBuy);
+            hand.MoveToFront(hand.Cards.Count - 1);
             _lastActionWasHold = false;
             _lastActionWasDiscard = false;
 
@@ -540,6 +579,8 @@ namespace Forest.GameSystem
             _lastDiscardTime = -999f;
             _buysInShelter = 0;
             _buysAfterShelter = 0;
+            _discardsInShelter = 0;
+            _discardsAfterShelter = 0;
             PlayerCardHand localHand = GetLocalPlayerHand();
             OnLocalHandChanged?.Invoke();
             OnActiveCardChanged?.Invoke(localHand != null ? localHand.ActiveCard : null);

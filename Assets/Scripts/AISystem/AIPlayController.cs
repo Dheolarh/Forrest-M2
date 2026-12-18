@@ -158,7 +158,7 @@ namespace Forest.AISystem
                 if (notificationBannerText != null)
                 {
                     if (notificationBannerFrame != null) notificationBannerFrame.SetActive(true);
-                    notificationBannerText.text = $"{ai.playerName} couldn't use your help tile and discarded it.";
+                    notificationBannerText.text = $"{ai.playerName} could not use your tile. It was thrown away.";
                 }
             }
             else
@@ -318,7 +318,7 @@ namespace Forest.AISystem
             {
                 if (notificationBannerFrame != null) notificationBannerFrame.SetActive(true);
                 notificationBannerText.text = winner != null
-                    ? $"{ai.playerName} finished! {winner.playerName} wins ({winner.points} pts)!"
+                    ? $"{ai.playerName} is done! {winner.playerName} wins with {winner.points} points!"
                     : $"{ai.playerName} finished!";
             }
         }
@@ -331,7 +331,7 @@ namespace Forest.AISystem
             {
                 if (notificationBannerFrame != null) notificationBannerFrame.SetActive(true);
                 notificationBannerText.text = winner != null
-                    ? $"Time's up! {winner.playerName} wins ({winner.points} pts)!"
+                    ? $"Time is up! {winner.playerName} wins with {winner.points} points!"
                     : "Time's up!";
             }
         }

@@ -10,7 +10,7 @@ namespace Forest.UI.Game
 {
     public sealed class SayItKeyboardController : MonoBehaviour
     {
-        private const string WrongSentenceMessage = "That was wrong, try again";
+        private const string WrongSentenceMessage = "Oops! Try again!";
 
         [Header("Frame & Display")]
         [SerializeField] private GameObject frameRoot;
@@ -59,7 +59,7 @@ namespace Forest.UI.Game
 
             if (promptText != null)
             {
-                promptText.text = $"SAY A SENTENCE WITH {word.ToUpperInvariant()}";
+                promptText.text = $"MAKE A SENTENCE WITH {word.ToUpperInvariant()}";
             }
 
             if (scrambledSentenceText != null)
